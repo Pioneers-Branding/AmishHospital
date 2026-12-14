@@ -1,0 +1,21 @@
+.tns-nav {
+    text-align: center;
+    margin-top: 5px;
+}
+
+    .tns-nav button {
+        background-color: #ccc;
+        border: none;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        margin: 0 5px;
+        cursor: pointer;
+    }
+
+    .tns-nav .tns-nav-active {
+        background-color: #333; /* Highlight the active dot */
+    }
+button[data-action] {
+    display: none;
+}
