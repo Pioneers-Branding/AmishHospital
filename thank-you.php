@@ -817,6 +817,11 @@ body.full-width-content #page.grid-container {
                   <div class="elementor-social-icons-wrapper elementor-grid"> <span class="elementor-grid-item"> <a class="elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-repeater-item-0267196" href="https://www.facebook.com/amishhopital" target="_blank"> <span class="elementor-screen-only">Facebook-f</span> <i class="fab fa-facebook-f"></i> </a> </span> <span class="elementor-grid-item"> <a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-dbaeb71" href="https://www.youtube.com/amishhospital" target="_blank"> <span class="elementor-screen-only">Youtube</span> <i class="fab fa-youtube"></i> </a> </span> <span class="elementor-grid-item"> <a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-d2d5c50" href="https://www.instagram.com/drumesh_shah/" target="_blank"> <span class="elementor-screen-only">Instagram</span> <i class="fab fa-instagram"></i> </a> </span></div>
                 </div>
               </div>
+              <div class="elementor-element elementor-widget elementor-widget-button" style="text-align:center;margin-top:26px;">
+                <div class="elementor-widget-container">
+                  <a class="thank-you-home-btn elementor-button elementor-size-md" href="./" style="display:inline-block;background-color:#9D0071;color:#ffffff;padding:12px 30px;border-radius:4px;font-size:15px;font-weight:500;text-decoration:none;">Back to Home</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -842,22 +847,11 @@ $(window).scroll(function () {
     <noscript><img alt="" height="1" src="_external/www.facebook.com/tr_850ba97f.bin" style="display: none;" width="1"/></noscript>
     <script id="flying-scripts" type="text/javascript">const loadScriptsTimer=setTimeout(loadScripts,4*1000);const userInteractionEvents=["mouseover","keydown","touchstart","touchmove","wheel"];userInteractionEvents.forEach(function(event){window.addEventListener(event,triggerScriptLoader,{passive:!0})});function triggerScriptLoader(){loadScripts();clearTimeout(loadScriptsTimer);userInteractionEvents.forEach(function(event){window.removeEventListener(event,triggerScriptLoader,{passive:!0})})}
 function loadScripts(){document.querySelectorAll("script[data-type='lazy']").forEach(function(elem){elem.setAttribute("src",elem.getAttribute("data-src"))})}</script>
-    <script id="swv-js" src="wp-content/plugins/contact-form-7/includes/swv/js/index.js"></script>
-    <script id="contact-form-7-js-extra"> var wpcf7 = {"api":{"root":"https://amishospital.com/wp-json/","namespace":"contact-form-7/v1"}};
-//# sourceURL=contact-form-7-js-extra </script>
-    <script id="contact-form-7-js" src="wp-content/plugins/contact-form-7/includes/js/index.js"></script>
     <script id="siteground-optimizer-lazy-sizes-js-js" src="wp-content/plugins/sg-cachepress/assets/js/lazysizes.min.js"></script>
-    <script id="wpcf7-redirect-script-js-extra"> var wpcf7r = {"ajax_url":"https://amishospital.com/wp-admin/admin-ajax.php"};
-//# sourceURL=wpcf7-redirect-script-js-extra </script>
-    <script id="wpcf7-redirect-script-js" src="wp-content/plugins/wpcf7-redirect/build/js/wpcf7r-fe.js"></script>
     <script id="generate-main-js-extra"> var generatepressMenu = {"toggleOpenedSubMenus":"1","openSubMenuLabel":"Open Sub-Menu","closeSubMenuLabel":"Close Sub-Menu"};
 //# sourceURL=generate-main-js-extra </script>
     <script id="generate-main-js" src="wp-content/themes/generatepress/assets/js/main.min.js"></script>
-    <script id="google-recaptcha-js" src="_external/www.google.com/recaptcha/api.js"></script>
     <script id="wp-polyfill-js" src="wp-includes/js/dist/vendor/wp-polyfill.min.js"></script>
-    <script id="wpcf7-recaptcha-js-extra"> var wpcf7_recaptcha = {"sitekey":"6Lcr1SIgAAAAAJeheYdZ2jzd6GK1RLJI-k6crREV","actions":{"homepage":"homepage","contactform":"contactform"}};
-//# sourceURL=wpcf7-recaptcha-js-extra </script>
-    <script id="wpcf7-recaptcha-js" src="wp-content/plugins/contact-form-7/modules/recaptcha/index.js"></script>
     <script id="elementor-pro-webpack-runtime-js" src="wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js"></script>
     <script id="elementor-webpack-runtime-js" src="wp-content/plugins/elementor/assets/js/webpack.runtime.min.js"></script>
     <script id="elementor-frontend-modules-js" src="wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>

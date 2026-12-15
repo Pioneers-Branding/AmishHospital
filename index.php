@@ -3090,8 +3090,7 @@ $(window).scroll(function () {
                           <p role="status" aria-live="polite" aria-atomic="true"></p>
                           <ul></ul>
                         </div>
-                        <form action="https://amishospital.com/#wpcf7-f2480-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
-                          <div style="display: none;"> <input name="_wpcf7" type="hidden" value="2480"/> <input name="_wpcf7_version" type="hidden" value="5.9.4"/> <input name="_wpcf7_locale" type="hidden" value="en_US"/> <input name="_wpcf7_unit_tag" type="hidden" value="wpcf7-f2480-o1"/> <input name="_wpcf7_container_post" type="hidden" value="0"/> <input name="_wpcf7_posted_data_hash" type="hidden" value=""/> <input name="_wpcf7_recaptcha_response" type="hidden" value=""/></div>
+                        <form accept-charset="UTF-8" action="https://app.formester.com/forms/TB4kBM0Ip/submissions" method="POST" class="wpcf7-form init" aria-label="Contact form" data-status="init" data-redirect="thank-you">
                           <div class="popup-form">
                             <div class="popup-form-group">
                               <p><i class="fas fa-user-tie"></i><label></label></p>
@@ -3145,13 +3144,7 @@ $(window).scroll(function () {
     <script id="flying-scripts" type="text/javascript">const loadScriptsTimer=setTimeout(loadScripts,4*1000);const userInteractionEvents=["mouseover","keydown","touchstart","touchmove","wheel"];userInteractionEvents.forEach(function(event){window.addEventListener(event,triggerScriptLoader,{passive:!0})});function triggerScriptLoader(){loadScripts();clearTimeout(loadScriptsTimer);userInteractionEvents.forEach(function(event){window.removeEventListener(event,triggerScriptLoader,{passive:!0})})}
 function loadScripts(){document.querySelectorAll("script[data-type='lazy']").forEach(function(elem){elem.setAttribute("src",elem.getAttribute("data-src"))})}</script>
     <script id="siteground-optimizer-lazy-sizes-js-js" src="wp-content/plugins/sg-cachepress/assets/js/lazysizes.min.js"></script>
-    <script id="swv-js" src="wp-content/plugins/contact-form-7/includes/swv/js/index.js"></script>
-    <script id="contact-form-7-js-extra"> var wpcf7 = {"api":{"root":"https://amishospital.com/wp-json/","namespace":"contact-form-7/v1"}};
-//# sourceURL=contact-form-7-js-extra </script>
-    <script id="contact-form-7-js" src="wp-content/plugins/contact-form-7/includes/js/index.js"></script>
-    <script id="wpcf7-redirect-script-js-extra"> var wpcf7r = {"ajax_url":"https://amishospital.com/wp-admin/admin-ajax.php"};
-//# sourceURL=wpcf7-redirect-script-js-extra </script>
-    <script id="wpcf7-redirect-script-js" src="wp-content/plugins/wpcf7-redirect/build/js/wpcf7r-fe.js"></script>
+    <script id="formester-forms-js" src="wp-content/themes/generatepress/assets/js/formester-forms.js"></script>
     <script id="generate-main-js-extra"> var generatepressMenu = {"toggleOpenedSubMenus":"1","openSubMenuLabel":"Open Sub-Menu","closeSubMenuLabel":"Close Sub-Menu"};
 //# sourceURL=generate-main-js-extra </script>
     <script id="generate-main-js" src="wp-content/themes/generatepress/assets/js/main.min.js"></script>

@@ -1838,8 +1838,7 @@ body.full-width-content #page.grid-container {
                                                     <p role="status" aria-live="polite" aria-atomic="true"></p>
                                                     <ul></ul>
                                                   </div>
-                                                  <form action="https://amishospital.com/best-hair-transplant-bhavnagar/#wpcf7-f2025-p7252-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
-                                                    <div style="display: none;"> <input name="_wpcf7" type="hidden" value="2025"/> <input name="_wpcf7_version" type="hidden" value="5.9.4"/> <input name="_wpcf7_locale" type="hidden" value="en_US"/> <input name="_wpcf7_unit_tag" type="hidden" value="wpcf7-f2025-p7252-o1"/> <input name="_wpcf7_container_post" type="hidden" value="7252"/> <input name="_wpcf7_posted_data_hash" type="hidden" value=""/> <input name="_wpcf7_recaptcha_response" type="hidden" value=""/></div>
+                                                  <form accept-charset="UTF-8" action="https://app.formester.com/forms/TB4kBM0Ip/submissions" method="POST" class="wpcf7-form init" aria-label="Contact form" data-status="init" data-redirect="thank-you">
                                                     <div class="seo-bnr-form">
                                                       <p><label> Your Name* </label><span class="wpcf7-form-control-wrap" data-name="your-name"><input aria-invalid="false" aria-required="true" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" name="your-name" placeholder="Enter Your Name" size="40" type="text" value=""/></span></p>
                                                       <p><label> Your Mobile Number* </label><span class="wpcf7-form-control-wrap" data-name="phone"><input aria-invalid="false" aria-required="true" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel" name="phone" placeholder="Enter Your Mobile Number" size="40" type="tel" value=""/></span></p>
@@ -2931,22 +2930,12 @@ $(window).scroll(function () {
     <noscript><img alt="" height="1" src="_external/www.facebook.com/tr_7366bfa9.bin" style="display: none;" width="1"/></noscript>
     <script id="flying-scripts" type="text/javascript">const loadScriptsTimer=setTimeout(loadScripts,4*1000);const userInteractionEvents=["mouseover","keydown","touchstart","touchmove","wheel"];userInteractionEvents.forEach(function(event){window.addEventListener(event,triggerScriptLoader,{passive:!0})});function triggerScriptLoader(){loadScripts();clearTimeout(loadScriptsTimer);userInteractionEvents.forEach(function(event){window.removeEventListener(event,triggerScriptLoader,{passive:!0})})}
 function loadScripts(){document.querySelectorAll("script[data-type='lazy']").forEach(function(elem){elem.setAttribute("src",elem.getAttribute("data-src"))})}</script>
-    <script id="swv-js" src="wp-content/plugins/contact-form-7/includes/swv/js/index.js"></script>
-    <script id="contact-form-7-js-extra"> var wpcf7 = {"api":{"root":"https://amishospital.com/wp-json/","namespace":"contact-form-7/v1"}};
-//# sourceURL=contact-form-7-js-extra </script>
-    <script id="contact-form-7-js" src="wp-content/plugins/contact-form-7/includes/js/index.js"></script>
+    <script id="formester-forms-js" src="wp-content/themes/generatepress/assets/js/formester-forms.js"></script>
     <script id="siteground-optimizer-lazy-sizes-js-js" src="wp-content/plugins/sg-cachepress/assets/js/lazysizes.min.js"></script>
-    <script id="wpcf7-redirect-script-js-extra"> var wpcf7r = {"ajax_url":"https://amishospital.com/wp-admin/admin-ajax.php"};
-//# sourceURL=wpcf7-redirect-script-js-extra </script>
-    <script id="wpcf7-redirect-script-js" src="wp-content/plugins/wpcf7-redirect/build/js/wpcf7r-fe.js"></script>
     <script id="generate-main-js-extra"> var generatepressMenu = {"toggleOpenedSubMenus":"1","openSubMenuLabel":"Open Sub-Menu","closeSubMenuLabel":"Close Sub-Menu"};
 //# sourceURL=generate-main-js-extra </script>
     <script id="generate-main-js" src="wp-content/themes/generatepress/assets/js/main.min.js"></script>
-    <script id="google-recaptcha-js" src="_external/www.google.com/recaptcha/api.js"></script>
     <script id="wp-polyfill-js" src="wp-includes/js/dist/vendor/wp-polyfill.min.js"></script>
-    <script id="wpcf7-recaptcha-js-extra"> var wpcf7_recaptcha = {"sitekey":"6Lcr1SIgAAAAAJeheYdZ2jzd6GK1RLJI-k6crREV","actions":{"homepage":"homepage","contactform":"contactform"}};
-//# sourceURL=wpcf7-recaptcha-js-extra </script>
-    <script id="wpcf7-recaptcha-js" src="wp-content/plugins/contact-form-7/modules/recaptcha/index.js"></script>
     <script id="smartmenus-js" src="wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js"></script>
     <script id="uael-isotope-js" src="wp-content/plugins/ultimate-elementor/assets/lib/isotope/isotope.min.js"></script>
     <script id="imagesloaded-js" src="wp-includes/js/imagesloaded.min.js"></script>

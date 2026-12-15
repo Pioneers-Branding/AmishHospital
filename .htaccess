@@ -7,10 +7,10 @@ RewriteEngine On
 # Block direct access to local helper/build scripts
 RewriteRule ^(?:build|router)(?:\.php)?$ - [R=404,L]
 
-# Redirect /index.php cleanly to directory root
-RewriteCond %{THE_REQUEST} \s/+[^\s?]*index\.php[\s?]
-RewriteCond %{REQUEST_URI} ^(.*/)index\.php$
-RewriteRule ^index\.php$ %1 [R=301,L]
+# Redirect /index, /index/, and /index.php cleanly to directory root (/)
+RewriteCond %{THE_REQUEST} \s/+[^\s?]*index(?:\.php|/)?[\s?]
+RewriteCond %{REQUEST_URI} ^(.*/)index(?:\.php|/)?$
+RewriteRule ^index(?:\.php|/)?$ %1 [R=301,L]
 
 # Redirect explicit *.php requests cleanly to extensionless URLs
 RewriteCond %{THE_REQUEST} \s/+[^\s?]*\.php[\s?]

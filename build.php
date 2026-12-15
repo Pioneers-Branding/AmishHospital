@@ -149,7 +149,7 @@ function toRootUrl(string $val, string $baseDirPosix): string
 function rewriteHtmlLinks(string $html, string $baseDirPosix): string
 {
     $html = preg_replace_callback(
-        '/\b(href|src|data-src)="([^"]*)"/',
+        '/\b(href|src|data-src|data-redirect)="([^"]*)"/',
         static function (array $m) use ($baseDirPosix): string {
             return $m[1] . '="' . toRootUrl($m[2], $baseDirPosix) . '"';
         },
@@ -274,5 +274,8 @@ foreach ($phpPages as [$srcPath, $relPosix]) {
     file_put_contents($targetPath, $rewritten);
     $builtPages++;
 }
+
+$redirects = "/index      /  301\n/index/     /  301\n/index.php  /  301\n";
+file_put_contents($dist . DIRECTORY_SEPARATOR . '_redirects', $redirects);
 
 echo "Built {$builtPages} clean-URL pages into dist/.\n";

@@ -28,8 +28,8 @@ if (in_array($decodedRel, ['router.php', 'build.php'], true) || in_array($decode
     return true;
 }
 
-// Redirect explicit /index.php and /*.php to clean extensionless URLs
-if ($decodedRel === 'index.php') {
+// Redirect explicit /index, /index/, /index.php and /*.php to clean URLs
+if (in_array($decodedRel, ['index', 'index/', 'index.php'], true)) {
     header('Location: /' . $querySuffix, true, 301);
     return true;
 }
