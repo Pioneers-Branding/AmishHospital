@@ -761,7 +761,117 @@ h1.entry-title {
 }
 .page-id-6092 .hide-home {
  display: none;
-} </style>
+}
+html {
+ overflow-x: clip;
+}
+body {
+ overflow-x: hidden;
+ overflow-x: clip;
+}
+body.full-width-content #page.grid-container {
+ padding-left: 0;
+ padding-right: 0;
+}
+.swiper-container {
+ overflow: hidden;
+ margin-left: auto;
+ margin-right: auto;
+}
+.elementor-12 .elementor-element.elementor-element-525ebd1 {
+ --container-widget-width: 100%;
+ width: 100%;
+ max-width: 100%;
+}
+.slick-slider {
+ position: relative;
+ display: block;
+ box-sizing: border-box;
+ -webkit-user-select: none;
+ -moz-user-select: none;
+ -ms-user-select: none;
+ user-select: none;
+ -webkit-touch-callout: none;
+ -ms-touch-action: pan-y;
+ touch-action: pan-y;
+ -webkit-tap-highlight-color: transparent;
+}
+.slick-list {
+ position: relative;
+ display: block;
+ overflow: hidden;
+ margin: 0;
+ padding: 0;
+}
+.slick-list:focus {
+ outline: none;
+}
+.slick-list.dragging {
+ cursor: pointer;
+}
+.slick-slider .slick-track,
+.slick-slider .slick-list {
+ -webkit-transform: translate3d(0, 0, 0);
+ -ms-transform: translate3d(0, 0, 0);
+ transform: translate3d(0, 0, 0);
+}
+.slick-track {
+ position: relative;
+ top: 0;
+ left: 0;
+ display: block;
+ margin-left: auto;
+ margin-right: auto;
+}
+.slick-track:before,
+.slick-track:after {
+ display: table;
+ content: '';
+}
+.slick-track:after {
+ clear: both;
+}
+.slick-loading .slick-track {
+ visibility: hidden;
+}
+.slick-slide,
+.uael-img-carousel-wrap.slick-initialized .slick-slide {
+ display: none;
+ float: left;
+ height: 100%;
+ min-height: 1px;
+}
+[dir='rtl'] .slick-slide {
+ float: right;
+}
+.slick-slide img {
+ display: block;
+}
+.slick-slide.slick-loading img {
+ display: none;
+}
+.slick-slide.dragging img {
+ pointer-events: none;
+}
+.slick-initialized .slick-slide,
+.uael-img-carousel-wrap.slick-initialized .slick-slide {
+ display: block;
+}
+.slick-loading .slick-slide {
+ visibility: hidden;
+}
+.slick-vertical .slick-slide {
+ display: block;
+ height: auto;
+ border: 1px solid transparent;
+}
+.slick-arrow.slick-hidden {
+ display: none;
+}
+.uael-img-carousel-wrap .slick-list {
+ height: auto !important;
+}
+</style>
     <script type="application/ld+json"> {
  "@context": "https://schema.org",
  "@type": "MedicalOrganization",
@@ -1896,22 +2006,22 @@ h1.entry-title {
                                             <div class="uael-gallery-parent uael-caption- uael-gallery-unjustified">
                                               <div data-image_carousel="{&quot;slidesToShow&quot;:2,&quot;slidesToScroll&quot;:1,&quot;autoplaySpeed&quot;:5000,&quot;autoplay&quot;:true,&quot;infinite&quot;:true,&quot;pauseOnHover&quot;:false,&quot;speed&quot;:500,&quot;arrows&quot;:true,&quot;dots&quot;:false,&quot;rtl&quot;:false,&quot;responsive&quot;:[{&quot;breakpoint&quot;:1024,&quot;settings&quot;:{&quot;slidesToShow&quot;:3,&quot;slidesToScroll&quot;:1}},{&quot;breakpoint&quot;:767,&quot;settings&quot;:{&quot;slidesToShow&quot;:1,&quot;slidesToScroll&quot;:1}}]}" class="uael-img-gallery-wrap uael-img-carousel-wrap uael-nav-arrows uael-image-lightbox-wrap" data-filter-default="All" data-lightbox_actions="[&quot;close&quot;]" data-lightbox-gallery-loop>
                                                 <div class="uael-grid-item uael-img-gallery-item-1">
-                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8857 lazyload" data-src="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg" decoding="async" fetchpriority="high" height="381" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8857 lazyload lazyload" data-src="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg" data-srcset="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg 800w, ../wp-content/uploads/2021/09/Phosphorus-Burns-300x143.jpg 300w, ../wp-content/uploads/2021/09/Phosphorus-Burns-768x366.jpg 768w" decoding="async" height="381" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8857 lazyload lazyload" decoding="async" height="381" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" src="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg" srcset="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg 800w, ../wp-content/uploads/2021/09/Phosphorus-Burns-300x143.jpg 300w, ../wp-content/uploads/2021/09/Phosphorus-Burns-768x366.jpg 768w" width="800"/></noscript></noscript></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
+                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8857" decoding="async" fetchpriority="high" height="381" src="../wp-content/uploads/2021/09/Phosphorus-Burns.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
                                                 </div>
                                                 <div class="uael-grid-item uael-img-gallery-item-2">
-                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8858 lazyload" data-src="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg" decoding="async" height="381" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8858 lazyload lazyload" data-src="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg" data-srcset="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg 800w, ../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant--300x143.jpg 300w, ../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant--768x366.jpg 768w" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8858 lazyload lazyload" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg" srcset="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg 800w, ../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant--300x143.jpg 300w, ../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant--768x366.jpg 768w" width="800"/></noscript></noscript></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
+                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8858" decoding="async" height="381" src="../wp-content/uploads/2021/09/Post-Burn-Hair-Transplant-.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
                                                 </div>
                                                 <div class="uael-grid-item uael-img-gallery-item-3">
-                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8859 lazyload" data-src="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg" decoding="async" height="381" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8859 lazyload lazyload" data-src="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg" data-srcset="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg 800w, ../wp-content/uploads/2021/09/Post-Burn-beard-transplant-300x143.jpg 300w, ../wp-content/uploads/2021/09/Post-Burn-beard-transplant-768x366.jpg 768w" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8859 lazyload lazyload" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg" srcset="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg 800w, ../wp-content/uploads/2021/09/Post-Burn-beard-transplant-300x143.jpg 300w, ../wp-content/uploads/2021/09/Post-Burn-beard-transplant-768x366.jpg 768w" width="800"/></noscript></noscript></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
+                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8859" decoding="async" height="381" src="../wp-content/uploads/2021/09/Post-Burn-beard-transplant.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
                                                 </div>
                                                 <div class="uael-grid-item uael-img-gallery-item-4">
-                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8860 lazyload" data-src="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg" decoding="async" height="381" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8860 lazyload lazyload" data-src="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg" data-srcset="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg 800w, ../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant-300x143.jpg 300w, ../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant-768x366.jpg 768w" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8860 lazyload lazyload" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg" srcset="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg 800w, ../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant-300x143.jpg 300w, ../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant-768x366.jpg 768w" width="800"/></noscript></noscript></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
+                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8860" decoding="async" height="381" src="../wp-content/uploads/2021/09/Post-Burn-Eye-Brow-Hair-Transplant.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
                                                 </div>
                                                 <div class="uael-grid-item uael-img-gallery-item-5">
-                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8861 lazyload" data-src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg" decoding="async" height="381" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8861 lazyload lazyload" data-src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg" data-srcset="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg 800w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1-300x143.jpg 300w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1-768x366.jpg 768w" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8861 lazyload lazyload" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg" srcset="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg 800w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1-300x143.jpg 300w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1-768x366.jpg 768w" width="800"/></noscript></noscript></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
+                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8861" decoding="async" height="381" src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
                                                 </div>
                                                 <div class="uael-grid-item uael-img-gallery-item-6">
-                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8862 lazyload" data-src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg" decoding="async" height="381" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8862 lazyload lazyload" data-src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg" data-srcset="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg 800w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-300x143.jpg 300w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-768x366.jpg 768w" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="800"/><noscript><img alt="" class="attachment-full size-full wp-image-8862 lazyload lazyload" decoding="async" height="381" loading="lazy" sizes="auto, (max-width: 800px) 100vw, 800px" src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg" srcset="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg 800w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-300x143.jpg 300w, ../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars-768x366.jpg 768w" width="800"/></noscript></noscript></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
+                                                  <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8862" decoding="async" height="381" src="../wp-content/uploads/2021/09/Co2-Fractional-Laser-For-Post-Burn-Scars.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div><p></p></a></div>
                                                 </div>
                                               </div>
                                             </div>
