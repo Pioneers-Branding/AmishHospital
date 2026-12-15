@@ -21,12 +21,19 @@ if (strpos($decodedRel, '..') !== false) {
     return true;
 }
 
+$internalScripts = ['router', 'build'];
+if (in_array($decodedRel, ['router.php', 'build.php'], true) || in_array($decodedRel, $internalScripts, true)) {
+    http_response_code(404);
+    echo '404 Not Found';
+    return true;
+}
+
 // Redirect explicit /index.php and /*.php to clean extensionless URLs
 if ($decodedRel === 'index.php') {
     header('Location: /' . $querySuffix, true, 301);
     return true;
 }
-if ($decodedRel !== 'router.php' && str_ends_with($decodedRel, '.php') && is_file($docRoot . '/' . $decodedRel)) {
+if (str_ends_with($decodedRel, '.php') && is_file($docRoot . '/' . $decodedRel)) {
     header('Location: /' . substr($rawRel, 0, -4) . $querySuffix, true, 301);
     return true;
 }
@@ -41,7 +48,7 @@ if ($decodedRel === '') {
 // Redirect trailing slash URLs (e.g. /about-amish-hospital/, /blog/) to clean extensionless URLs
 if (str_ends_with($decodedRel, '/')) {
     $trimmedDecoded = rtrim($decodedRel, '/');
-    if ($trimmedDecoded !== '' && $trimmedDecoded !== 'router' && is_file($docRoot . '/' . $trimmedDecoded . '.php')) {
+    if ($trimmedDecoded !== '' && !in_array($trimmedDecoded, $internalScripts, true) && is_file($docRoot . '/' . $trimmedDecoded . '.php')) {
         header('Location: /' . rtrim($rawRel, '/') . $querySuffix, true, 301);
         return true;
     }
@@ -49,7 +56,7 @@ if (str_ends_with($decodedRel, '/')) {
 
 // Route clean extensionless URLs to matching .php file (checked before existing directories like blog/)
 $phpCandidate = $docRoot . '/' . $decodedRel . '.php';
-if ($decodedRel !== 'router' && is_file($phpCandidate)) {
+if (is_file($phpCandidate)) {
     chdir(dirname($phpCandidate));
     require $phpCandidate;
     return true;

@@ -4,6 +4,9 @@ DirectoryIndex index.php index.html
 
 RewriteEngine On
 
+# Block direct access to local helper/build scripts
+RewriteRule ^(?:build|router)(?:\.php)?$ - [R=404,L]
+
 # Redirect /index.php cleanly to directory root
 RewriteCond %{THE_REQUEST} \s/+[^\s?]*index\.php[\s?]
 RewriteCond %{REQUEST_URI} ^(.*/)index\.php$

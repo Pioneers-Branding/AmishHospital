@@ -1,0 +1,9 @@
+[build]
+  command = "php build.php"
+  publish = "dist"
+
+[build.environment]
+  PHP_VERSION = "8.3"
+
+[build.processing.html]
+  pretty_urls = true
