@@ -5,27 +5,26 @@ DirectoryIndex index.php index.html
 RewriteEngine On
 
 # Block direct access to local helper/build scripts
-RewriteRule ^(?:build|router)(?:\.php)?$ - [R=404,L]
+RewriteRule ^(?:build|router)(?:\.php|/)?$ - [R=404,L]
 
 # Redirect /index, /index/, and /index.php cleanly to directory root (/)
 RewriteCond %{THE_REQUEST} \s/+[^\s?]*index(?:\.php|/)?[\s?]
 RewriteCond %{REQUEST_URI} ^(.*/)index(?:\.php|/)?$
 RewriteRule ^index(?:\.php|/)?$ %1 [R=301,L]
 
-# Redirect explicit *.php requests cleanly to extensionless URLs
+# Redirect explicit *.php page requests to clean URLs with a trailing slash
 RewriteCond %{THE_REQUEST} \s/+[^\s?]*\.php[\s?]
-RewriteCond %{REQUEST_URI} ^(.+?)\.php$
-RewriteRule ^(.+)\.php$ %1 [R=301,L]
-
-# Strip trailing slash on non-root URLs so relative CSS/JS/image paths stay valid
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_URI} ^(.*[^/])/$
-RewriteRule ^(.+)/$ %1 [R=301,L]
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^(.+)\.php$ /$1/ [R=301,L]
 
 # Serve existing static assets directly
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 
-# Route clean extensionless URLs to matching .php files (including blog -> blog.php)
-RewriteCond %{REQUEST_FILENAME}.php -f
-RewriteRule ^(.+)$ $1.php [L]
+# Add a trailing slash to clean page URLs (e.g. /contact-us -> /contact-us/)
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^(.*[^/])$ /$1/ [R=301,L]
+
+# Route clean trailing-slash URLs to matching .php files (e.g. /blog/ -> blog.php)
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^(.+)/$ $1.php [L]

@@ -14,276 +14,276 @@
  font-style: italic;
  font-weight: 100;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiAyp8kv8JHgFVrJJLmE0tCMPc.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiAyp8kv8JHgFVrJJLmE0tCMPc.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 200;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmv1pVF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmv1pVF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 300;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm21lVF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm21lVF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 400;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrJJLucHtF.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrJJLucHtF.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 500;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmg1hVF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmg1hVF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 600;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmr19VF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmr19VF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 700;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmy15VF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmy15VF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 800;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm111VF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm111VF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: italic;
  font-weight: 900;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm81xVF9eL.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm81xVF9eL.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 100;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrLPTucHtF.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrLPTucHtF.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 200;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLFj_Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLFj_Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 300;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDz8Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDz8Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 400;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiEyp8kv8JHgFVrJJfedw.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiEyp8kv8JHgFVrJJfedw.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 500;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 600;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 700;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 800;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDD4Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDD4Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Poppins';
  font-style: normal;
  font-weight: 900;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLBT5Z1xlEA.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLBT5Z1xlEA.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: italic;
  font-weight: 100;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzAdKg.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOiCnqEu92Fr1Mu51QrEzAdKg.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: italic;
  font-weight: 300;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc6CsE.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TjASc6CsE.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: italic;
  font-weight: 400;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzc.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1Mu51xIIzc.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: italic;
  font-weight: 500;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc6CsE.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51S7ACc6CsE.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: italic;
  font-weight: 700;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic6CsE.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TzBic6CsE.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: italic;
  font-weight: 900;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc6CsE.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOjCnqEu92Fr1Mu51TLBCc6CsE.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: normal;
  font-weight: 100;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxIIzc.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOkCnqEu92Fr1MmgVxIIzc.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: normal;
  font-weight: 300;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc9.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmSU5fBBc9.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: normal;
  font-weight: 400;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxP.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOmCnqEu92Fr1Mu4mxP.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: normal;
  font-weight: 500;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fBBc9.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmEU9fBBc9.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: normal;
  font-weight: 700;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc9.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmWUlfBBc9.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto';
  font-style: normal;
  font-weight: 900;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfBBc9.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/roboto/v30/KFOlCnqEu92Fr1MmYUtfBBc9.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 100;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 200;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDISmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDISmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 300;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 400;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 500;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjovoSmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjovoSmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 600;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoUoOmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoUoOmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 700;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 800;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDIOmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDIOmb2Rm.ttf") format('truetype');
 }
 @font-face {
  font-family: 'Roboto Slab';
  font-style: normal;
  font-weight: 900;
  font-display: swap;
- src: url("../_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoJYOmb2Rm.ttf") format('truetype');
+ src: url("/_external/fonts.gstatic.com/s/robotoslab/v34/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoJYOmb2Rm.ttf") format('truetype');
 } </style>
-    <link rel="stylesheet" id="siteground-optimizer-combined-css-b710fe8655ce001c464a2d09f7d32bf2" href="../wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-css-b710fe8655ce001c464a2d09f7d32bf2.css" media="all">
-    <link rel="preload" href="../wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-css-b710fe8655ce001c464a2d09f7d32bf2.css" as="style">
+    <link rel="stylesheet" id="siteground-optimizer-combined-css-b710fe8655ce001c464a2d09f7d32bf2" href="/wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-css-b710fe8655ce001c464a2d09f7d32bf2.css" media="all">
+    <link rel="preload" href="/wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-css-b710fe8655ce001c464a2d09f7d32bf2.css" as="style">
     <link rel="canonical" href="https://amishospital.com/blog/breast-augmentation-surgery/">
     <meta property="og:locale" content="en_US">
     <meta property="og:type" content="article">
@@ -329,13 +329,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
     <script id="jquery-core-js-extra"> var pp = {"ajax_url":"https://amishospital.com/wp-admin/admin-ajax.php"};
 //# sourceURL=jquery-core-js-extra </script>
-    <script id="jquery-core-js" src="../wp-includes/js/jquery/jquery.min.js"></script>
-    <script id="jquery-migrate-js" src="../wp-includes/js/jquery/jquery-migrate.min.js"></script>
-    <script id="jquery-bind-first-js" src="../wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js"></script>
-    <script id="js-cookie-pys-js" src="../wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js"></script>
+    <script id="jquery-core-js" src="/wp-includes/js/jquery/jquery.min.js"></script>
+    <script id="jquery-migrate-js" src="/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+    <script id="jquery-bind-first-js" src="/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js"></script>
+    <script id="js-cookie-pys-js" src="/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js"></script>
     <script id="pys-js-extra"> var pysOptions = {"staticEvents":{"facebook":{"init_event":[{"delay":0,"type":"static","name":"PageView","pixelIds":["575334970172498"],"eventID":"429834e9-af94-463c-b1b1-2a9bd7aab389","params":{"post_category":"Before After Images, Rhinoplasty","page_title":"Breast Augmentation Surgery","post_type":"post","post_id":3923,"plugin":"PixelYourSite","user_role":"guest","event_url":"amishospital.com/blog/breast-augmentation-surgery/"},"e_id":"init_event","ids":[],"hasTimeWindow":false,"timeWindow":0,"woo_order":"","edd_order":""}]}},"dynamicEvents":{"automatic_event_form":{"facebook":{"delay":0,"type":"dyn","name":"Form","pixelIds":["575334970172498"],"eventID":"0779cd4c-b7f3-40df-8cfd-0b4d6cc82f14","params":{"page_title":"Breast Augmentation Surgery","post_type":"post","post_id":3923,"plugin":"PixelYourSite","user_role":"guest","event_url":"amishospital.com/blog/breast-augmentation-surgery/"},"e_id":"automatic_event_form","ids":[],"hasTimeWindow":false,"timeWindow":0,"woo_order":"","edd_order":""}},"automatic_event_download":{"facebook":{"delay":0,"type":"dyn","name":"Download","extensions":["","doc","exe","js","pdf","ppt","tgz","zip","xls"],"pixelIds":["575334970172498"],"eventID":"dbec8619-2daa-424f-a207-96a341da8254","params":{"page_title":"Breast Augmentation Surgery","post_type":"post","post_id":3923,"plugin":"PixelYourSite","user_role":"guest","event_url":"amishospital.com/blog/breast-augmentation-surgery/"},"e_id":"automatic_event_download","ids":[],"hasTimeWindow":false,"timeWindow":0,"woo_order":"","edd_order":""}},"automatic_event_comment":{"facebook":{"delay":0,"type":"dyn","name":"Comment","pixelIds":["575334970172498"],"eventID":"34fa7004-eaf2-4c3c-835a-4fd9283bef4d","params":{"page_title":"Breast Augmentation Surgery","post_type":"post","post_id":3923,"plugin":"PixelYourSite","user_role":"guest","event_url":"amishospital.com/blog/breast-augmentation-surgery/"},"e_id":"automatic_event_comment","ids":[],"hasTimeWindow":false,"timeWindow":0,"woo_order":"","edd_order":""}}},"triggerEvents":[],"triggerEventTypes":[],"facebook":{"pixelIds":["575334970172498"],"advancedMatching":[],"advancedMatchingEnabled":false,"removeMetadata":false,"contentParams":{"post_type":"post","post_id":3923,"content_name":"Breast Augmentation Surgery","categories":"Before After Images, Rhinoplasty","tags":""},"commentEventEnabled":true,"wooVariableAsSimple":false,"downloadEnabled":true,"formEventEnabled":true,"serverApiEnabled":false,"wooCRSendFromServer":false,"send_external_id":null},"debug":"","siteUrl":"https://amishospital.com","ajaxUrl":"https://amishospital.com/wp-admin/admin-ajax.php","ajax_event":"3824b9895d","enable_remove_download_url_param":"1","cookie_duration":"7","last_visit_duration":"60","enable_success_send_form":"","ajaxForServerEvent":"1","send_external_id":"1","external_id_expire":"180","google_consent_mode":"1","gdpr":{"ajax_enabled":false,"all_disabled_by_api":false,"facebook_disabled_by_api":false,"analytics_disabled_by_api":false,"google_ads_disabled_by_api":false,"pinterest_disabled_by_api":false,"bing_disabled_by_api":false,"externalID_disabled_by_api":false,"facebook_prior_consent_enabled":true,"analytics_prior_consent_enabled":true,"google_ads_prior_consent_enabled":null,"pinterest_prior_consent_enabled":true,"bing_prior_consent_enabled":true,"cookiebot_integration_enabled":false,"cookiebot_facebook_consent_category":"marketing","cookiebot_analytics_consent_category":"statistics","cookiebot_tiktok_consent_category":"marketing","cookiebot_google_ads_consent_category":null,"cookiebot_pinterest_consent_category":"marketing","cookiebot_bing_consent_category":"marketing","consent_magic_integration_enabled":false,"real_cookie_banner_integration_enabled":false,"cookie_notice_integration_enabled":false,"cookie_law_info_integration_enabled":false,"analytics_storage":{"enabled":true,"value":"granted","filter":false},"ad_storage":{"enabled":true,"value":"granted","filter":false},"ad_user_data":{"enabled":true,"value":"granted","filter":false},"ad_personalization":{"enabled":true,"value":"granted","filter":false}},"cookie":{"disabled_all_cookie":false,"disabled_start_session_cookie":false,"disabled_advanced_form_data_cookie":false,"disabled_landing_page_cookie":false,"disabled_first_visit_cookie":false,"disabled_trafficsource_cookie":false,"disabled_utmTerms_cookie":false,"disabled_utmId_cookie":false},"tracking_analytics":{"TrafficSource":"direct","TrafficLanding":"https://amishospital.com/","TrafficUtms":[],"TrafficUtmsId":[]},"woo":{"enabled":false},"edd":{"enabled":false}};
 //# sourceURL=pys-js-extra </script>
-    <script id="pys-js" src="../wp-content/plugins/pixelyoursite/dist/scripts/public.js"></script>
+    <script id="pys-js" src="/wp-content/plugins/pixelyoursite/dist/scripts/public.js"></script>
     <link rel="https://api.w.org/" href="https://amishospital.com/wp-json/">
     <link rel="alternate" title="JSON" type="application/json" href="https://amishospital.com/wp-json/wp/v2/posts/3923">
     <link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://amishospital.com/xmlrpc.php?rsd">
@@ -344,9 +344,9 @@
     <script data-src="data:text/javascript;base64,KGZ1bmN0aW9uKHcsZCxzLGwsaSl7d1tsXT13W2xdfHxbXTt3W2xdLnB1c2goeydndG0uc3RhcnQnOgpuZXcgRGF0ZSgpLmdldFRpbWUoKSxldmVudDonZ3RtLmpzJ30pO3ZhciBmPWQuZ2V0RWxlbWVudHNCeVRhZ05hbWUocylbMF0sCmo9ZC5jcmVhdGVFbGVtZW50KHMpLGRsPWwhPSdkYXRhTGF5ZXInPycmbD0nK2w6Jyc7ai5hc3luYz10cnVlO2ouc3JjPQonaHR0cHM6Ly93d3cuZ29vZ2xldGFnbWFuYWdlci5jb20vZ3RtLmpzP2lkPScraStkbDtmLnBhcmVudE5vZGUuaW5zZXJ0QmVmb3JlKGosZik7Cn0pKHdpbmRvdyxkb2N1bWVudCwnc2NyaXB0JywnZGF0YUxheWVyJywnR1RNLU5NUU03SFInKTs=" data-type="lazy"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="generator" content="Elementor 3.21.5; features: e_optimized_assets_loading, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
-    <link rel="icon" href="../wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1-150x150.jpg" sizes="32x32">
-    <link rel="icon" href="../wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1.jpg" sizes="192x192">
-    <link rel="apple-touch-icon" href="../wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1.jpg">
+    <link rel="icon" href="/wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1-150x150.jpg" sizes="32x32">
+    <link rel="icon" href="/wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1.jpg" sizes="192x192">
+    <link rel="apple-touch-icon" href="/wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1.jpg">
     <meta name="msapplication-TileImage" content="https://amishospital.com/wp-content/uploads/2021/05/cropped-logo-new-1-192x192-1.jpg">
     <style id="wp-custom-css"> .no-hover-effect a:hover, .no-hover-effect a:focus, .no-hover-effect a:active {
  color: #000000;
@@ -915,7 +915,7 @@ body.full-width-content #page.grid-container {
             <div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-f661c28" data-id="f661c28" data-element_type="column">
               <div class="elementor-widget-wrap elementor-element-populated">
                 <div class="elementor-element elementor-element-b8921ff elementor-widget elementor-widget-theme-site-logo elementor-widget-image" data-id="b8921ff" data-element_type="widget" data-widget_type="theme-site-logo.default">
-                  <div class="elementor-widget-container"> <a href="../"> <img alt="Amish Hospital" class="attachment-full size-full wp-image-1679" height="51" src="../wp-content/uploads/2021/04/Amish-Logo.png" width="250"/> </a></div>
+                  <div class="elementor-widget-container"> <a href="/"> <img alt="Amish Hospital" class="attachment-full size-full wp-image-1679" height="51" src="/wp-content/uploads/2021/04/Amish-Logo.png" width="250"/> </a></div>
                 </div>
               </div>
             </div>
@@ -925,13 +925,13 @@ body.full-width-content #page.grid-container {
                   <div class="elementor-widget-container">
                     <nav migration_allowed="1" migrated="0" role="navigation" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-grow">
                       <ul id="menu-1-ea02339" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -940,53 +940,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -994,40 +994,40 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/">Contact Us</a></li>
                       </ul>
                     </nav>
                     <div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false"> <i aria-hidden="true" class="eicon-menu-bar" role="presentation"></i> <span class="elementor-screen-only">Menu</span></div>
                     <nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" role="navigation" aria-hidden="true">
                       <ul id="menu-2-ea02339" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../" tabindex="-1">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/" tabindex="-1">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item" tabindex="-1">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital" tabindex="-1">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah" tabindex="-1">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials" tabindex="-1">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/" tabindex="-1">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/" tabindex="-1">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/" tabindex="-1">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1036,53 +1036,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item" tabindex="-1">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara" tabindex="-1">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara" tabindex="-1">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/" tabindex="-1">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/" tabindex="-1">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item" tabindex="-1">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara" tabindex="-1">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara" tabindex="-1">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara" tabindex="-1">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara" tabindex="-1">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara" tabindex="-1">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara" tabindex="-1">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/" tabindex="-1">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/" tabindex="-1">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/" tabindex="-1">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/" tabindex="-1">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/" tabindex="-1">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/" tabindex="-1">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item" tabindex="-1">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara" tabindex="-1">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara" tabindex="-1">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/" tabindex="-1">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/" tabindex="-1">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item" tabindex="-1">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara" tabindex="-1">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara" tabindex="-1">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara" tabindex="-1">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara" tabindex="-1">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara" tabindex="-1">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara" tabindex="-1">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara" tabindex="-1">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara" tabindex="-1">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara" tabindex="-1">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara" tabindex="-1">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/" tabindex="-1">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/" tabindex="-1">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/" tabindex="-1">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/" tabindex="-1">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/" tabindex="-1">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/" tabindex="-1">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/" tabindex="-1">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/" tabindex="-1">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/" tabindex="-1">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/" tabindex="-1">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item" tabindex="-1">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara" tabindex="-1">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara" tabindex="-1">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara" tabindex="-1">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara" tabindex="-1">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara" tabindex="-1">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara" tabindex="-1">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/" tabindex="-1">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/" tabindex="-1">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/" tabindex="-1">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/" tabindex="-1">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/" tabindex="-1">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/" tabindex="-1">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1090,28 +1090,28 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item" tabindex="-1">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara" tabindex="-1">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara" tabindex="-1">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara" tabindex="-1">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/" tabindex="-1">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/" tabindex="-1">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/" tabindex="-1">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item" tabindex="-1">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara" tabindex="-1">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara" tabindex="-1">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara" tabindex="-1">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/" tabindex="-1">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/" tabindex="-1">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/" tabindex="-1">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item" tabindex="-1">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery" tabindex="-1">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery" tabindex="-1">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/" tabindex="-1">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/" tabindex="-1">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog" tabindex="-1">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us" tabindex="-1">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/" tabindex="-1">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/" tabindex="-1">Contact Us</a></li>
                       </ul>
                     </nav>
                   </div>
@@ -1134,7 +1134,7 @@ body.full-width-content #page.grid-container {
             <div class="elementor-column elementor-col-25 elementor-top-column elementor-element elementor-element-8c84679" data-id="8c84679" data-element_type="column">
               <div class="elementor-widget-wrap elementor-element-populated">
                 <div class="elementor-element elementor-element-ffb8fc6 elementor-widget elementor-widget-theme-site-logo elementor-widget-image" data-id="ffb8fc6" data-element_type="widget" data-widget_type="theme-site-logo.default">
-                  <div class="elementor-widget-container"> <a href="../"> <img alt="Amish Hospital" class="attachment-full size-full wp-image-1679" height="51" src="../wp-content/uploads/2021/04/Amish-Logo.png" width="250"/> </a></div>
+                  <div class="elementor-widget-container"> <a href="/"> <img alt="Amish Hospital" class="attachment-full size-full wp-image-1679" height="51" src="/wp-content/uploads/2021/04/Amish-Logo.png" width="250"/> </a></div>
                 </div>
               </div>
             </div>
@@ -1144,13 +1144,13 @@ body.full-width-content #page.grid-container {
                   <div class="elementor-widget-container">
                     <nav migration_allowed="1" migrated="0" role="navigation" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-grow">
                       <ul id="menu-1-525ebd1" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1159,53 +1159,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1213,40 +1213,40 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/">Contact Us</a></li>
                       </ul>
                     </nav>
                     <div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false"> <i aria-hidden="true" class="eicon-menu-bar" role="presentation"></i> <span class="elementor-screen-only">Menu</span></div>
                     <nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" role="navigation" aria-hidden="true">
                       <ul id="menu-2-525ebd1" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../" tabindex="-1">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/" tabindex="-1">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item" tabindex="-1">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital" tabindex="-1">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah" tabindex="-1">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials" tabindex="-1">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/" tabindex="-1">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/" tabindex="-1">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/" tabindex="-1">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1255,53 +1255,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item" tabindex="-1">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara" tabindex="-1">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara" tabindex="-1">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/" tabindex="-1">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/" tabindex="-1">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item" tabindex="-1">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara" tabindex="-1">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara" tabindex="-1">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara" tabindex="-1">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara" tabindex="-1">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara" tabindex="-1">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara" tabindex="-1">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/" tabindex="-1">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/" tabindex="-1">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/" tabindex="-1">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/" tabindex="-1">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/" tabindex="-1">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/" tabindex="-1">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item" tabindex="-1">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara" tabindex="-1">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara" tabindex="-1">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/" tabindex="-1">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/" tabindex="-1">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item" tabindex="-1">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara" tabindex="-1">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara" tabindex="-1">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara" tabindex="-1">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara" tabindex="-1">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara" tabindex="-1">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara" tabindex="-1">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara" tabindex="-1">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara" tabindex="-1">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara" tabindex="-1">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara" tabindex="-1">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/" tabindex="-1">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/" tabindex="-1">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/" tabindex="-1">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/" tabindex="-1">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/" tabindex="-1">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/" tabindex="-1">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/" tabindex="-1">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/" tabindex="-1">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/" tabindex="-1">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/" tabindex="-1">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item" tabindex="-1">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara" tabindex="-1">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara" tabindex="-1">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara" tabindex="-1">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara" tabindex="-1">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara" tabindex="-1">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara" tabindex="-1">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/" tabindex="-1">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/" tabindex="-1">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/" tabindex="-1">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/" tabindex="-1">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/" tabindex="-1">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/" tabindex="-1">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1309,28 +1309,28 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item" tabindex="-1">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara" tabindex="-1">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara" tabindex="-1">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara" tabindex="-1">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/" tabindex="-1">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/" tabindex="-1">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/" tabindex="-1">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item" tabindex="-1">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara" tabindex="-1">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara" tabindex="-1">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara" tabindex="-1">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/" tabindex="-1">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/" tabindex="-1">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/" tabindex="-1">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item" tabindex="-1">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery" tabindex="-1">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery" tabindex="-1">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/" tabindex="-1">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/" tabindex="-1">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog" tabindex="-1">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us" tabindex="-1">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/" tabindex="-1">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/" tabindex="-1">Contact Us</a></li>
                       </ul>
                     </nav>
                   </div>
@@ -1361,13 +1361,13 @@ body.full-width-content #page.grid-container {
                   <div class="elementor-widget-container">
                     <nav migration_allowed="1" migrated="0" role="navigation" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none">
                       <ul id="menu-1-db10d1b" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1376,53 +1376,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1430,40 +1430,40 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/">Contact Us</a></li>
                       </ul>
                     </nav>
                     <div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false"> <i aria-hidden="true" class="eicon-menu-bar" role="presentation"></i> <span class="elementor-screen-only">Menu</span></div>
                     <nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" role="navigation" aria-hidden="true">
                       <ul id="menu-2-db10d1b" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../" tabindex="-1">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/" tabindex="-1">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item" tabindex="-1">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital" tabindex="-1">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah" tabindex="-1">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials" tabindex="-1">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/" tabindex="-1">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/" tabindex="-1">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/" tabindex="-1">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1472,53 +1472,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item" tabindex="-1">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara" tabindex="-1">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara" tabindex="-1">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/" tabindex="-1">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/" tabindex="-1">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item" tabindex="-1">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara" tabindex="-1">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara" tabindex="-1">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara" tabindex="-1">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara" tabindex="-1">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara" tabindex="-1">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara" tabindex="-1">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/" tabindex="-1">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/" tabindex="-1">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/" tabindex="-1">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/" tabindex="-1">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/" tabindex="-1">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/" tabindex="-1">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item" tabindex="-1">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara" tabindex="-1">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara" tabindex="-1">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/" tabindex="-1">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/" tabindex="-1">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item" tabindex="-1">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara" tabindex="-1">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara" tabindex="-1">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara" tabindex="-1">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara" tabindex="-1">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara" tabindex="-1">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara" tabindex="-1">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara" tabindex="-1">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara" tabindex="-1">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara" tabindex="-1">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara" tabindex="-1">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/" tabindex="-1">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/" tabindex="-1">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/" tabindex="-1">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/" tabindex="-1">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/" tabindex="-1">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/" tabindex="-1">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/" tabindex="-1">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/" tabindex="-1">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/" tabindex="-1">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/" tabindex="-1">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item" tabindex="-1">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara" tabindex="-1">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara" tabindex="-1">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara" tabindex="-1">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara" tabindex="-1">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara" tabindex="-1">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara" tabindex="-1">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/" tabindex="-1">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/" tabindex="-1">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/" tabindex="-1">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/" tabindex="-1">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/" tabindex="-1">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/" tabindex="-1">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1526,28 +1526,28 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item" tabindex="-1">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara" tabindex="-1">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara" tabindex="-1">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara" tabindex="-1">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/" tabindex="-1">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/" tabindex="-1">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/" tabindex="-1">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item" tabindex="-1">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara" tabindex="-1">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara" tabindex="-1">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara" tabindex="-1">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/" tabindex="-1">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/" tabindex="-1">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/" tabindex="-1">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item" tabindex="-1">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery" tabindex="-1">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery" tabindex="-1">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/" tabindex="-1">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/" tabindex="-1">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog" tabindex="-1">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us" tabindex="-1">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/" tabindex="-1">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/" tabindex="-1">Contact Us</a></li>
                       </ul>
                     </nav>
                   </div>
@@ -1564,13 +1564,13 @@ body.full-width-content #page.grid-container {
                   <div class="elementor-widget-container">
                     <nav migration_allowed="1" migrated="0" role="navigation" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-none">
                       <ul id="menu-1-1d5fd49" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1579,53 +1579,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1633,40 +1633,40 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/">Contact Us</a></li>
                       </ul>
                     </nav>
                     <div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false"> <i aria-hidden="true" class="eicon-menu-bar" role="presentation"></i> <span class="elementor-screen-only">Menu</span></div>
                     <nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" role="navigation" aria-hidden="true">
                       <ul id="menu-2-1d5fd49" class="elementor-nav-menu">
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="../" tabindex="-1">Home</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1164"><a class="elementor-item" href="/" tabindex="-1">Home</a></li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-329">
                           <a class="elementor-item" tabindex="-1">Know About</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="../about-amish-hospital" tabindex="-1">About Amish Hospital</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="../about-dr-umesh-shah" tabindex="-1">About Dr. Umesh Shah</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="../testimonials" tabindex="-1">Testimonials</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2911"><a class="elementor-sub-item" href="/about-amish-hospital/" tabindex="-1">About Amish Hospital</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1645"><a class="elementor-sub-item" href="/about-dr-umesh-shah/" tabindex="-1">About Dr. Umesh Shah</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2986"><a class="elementor-sub-item" href="/testimonials/" tabindex="-1">Testimonials</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5352">
@@ -1675,53 +1675,53 @@ body.full-width-content #page.grid-container {
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5465">
                               <a class="elementor-sub-item" tabindex="-1">Hair</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara" tabindex="-1">Hair Transplant</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="../beard-transplant-vadodara" tabindex="-1">Beard Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10595"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/" tabindex="-1">Hair Transplant</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469"><a class="elementor-sub-item" href="/beard-transplant-vadodara/" tabindex="-1">Beard Transplant</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5467">
                               <a class="elementor-sub-item" tabindex="-1">Face</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara" tabindex="-1">Rhinoplasty</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="../chin-surgery-vadodara" tabindex="-1">Chin Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="../lip-augmentation-vadodara" tabindex="-1">Lip Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="../ear-surgery-vadodara" tabindex="-1">Ear Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="../face-lift-vadodara" tabindex="-1">Face Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="../neck-lift-vadodara" tabindex="-1">Neck Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3412"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/" tabindex="-1">Rhinoplasty</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5911"><a class="elementor-sub-item" href="/chin-surgery-vadodara/" tabindex="-1">Chin Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6024"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/" tabindex="-1">Lip Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6021"><a class="elementor-sub-item" href="/ear-surgery-vadodara/" tabindex="-1">Ear Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6492"><a class="elementor-sub-item" href="/face-lift-vadodara/" tabindex="-1">Face Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6493"><a class="elementor-sub-item" href="/neck-lift-vadodara/" tabindex="-1">Neck Lift</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5469">
                               <a class="elementor-sub-item" tabindex="-1">Breast</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="../breast-augmentation-vadodara" tabindex="-1">Breast Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara" tabindex="-1">Breast Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/" tabindex="-1">Gynecomastia (Man Boobs)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5832"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/" tabindex="-1">Breast Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5831"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/" tabindex="-1">Breast Lift Surgery</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5468">
                               <a class="elementor-sub-item" tabindex="-1">Body</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="../liposuction-vadodara" tabindex="-1">Liposuction</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara" tabindex="-1">Tummy Tuck Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="../body-contouring-vadodara" tabindex="-1">Body Contouring</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="../cryolipolysis-vadodara" tabindex="-1">Cryolipolysis</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="../lipodissolve-vadodara" tabindex="-1">Lipodissolve</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara" tabindex="-1">Arm Lift surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara" tabindex="-1">Buttock Augmentation</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara" tabindex="-1">Body Lift Surgery</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="../thigh-lift-vadodara" tabindex="-1">Thigh Lift</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="../vaser-liposuction-vadodara" tabindex="-1">Vaser Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2985"><a class="elementor-sub-item" href="/liposuction-vadodara/" tabindex="-1">Liposuction</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3558"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/" tabindex="-1">Tummy Tuck Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4259"><a class="elementor-sub-item" href="/body-contouring-vadodara/" tabindex="-1">Body Contouring</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5006"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/" tabindex="-1">Cryolipolysis</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5007"><a class="elementor-sub-item" href="/lipodissolve-vadodara/" tabindex="-1">Lipodissolve</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6022"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/" tabindex="-1">Arm Lift surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6023"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/" tabindex="-1">Buttock Augmentation</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6037"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/" tabindex="-1">Body Lift Surgery</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6491"><a class="elementor-sub-item" href="/thigh-lift-vadodara/" tabindex="-1">Thigh Lift</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8873"><a class="elementor-sub-item" href="/vaser-liposuction-vadodara/" tabindex="-1">Vaser Liposuction</a></li>
                               </ul>
                             </li>
                             <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5466">
                               <a class="elementor-sub-item" tabindex="-1">Skin</a>
                               <ul class="sub-menu elementor-nav-menu--dropdown">
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="../botox-vadodara" tabindex="-1">Botox Treatment</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara" tabindex="-1">Leucoderma (White Patches)</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="../dermabrasion-vadodara" tabindex="-1">Dermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="../microdermabrasion-vadodara" tabindex="-1">Microdermabrasion</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara" tabindex="-1">Chemical Peel</a></li>
-                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara" tabindex="-1">Mesotherapy</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470"><a class="elementor-sub-item" href="/botox-vadodara/" tabindex="-1">Botox Treatment</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5010"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/" tabindex="-1">Leucoderma (White Patches)</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5008"><a class="elementor-sub-item" href="/dermabrasion-vadodara/" tabindex="-1">Dermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5909"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/" tabindex="-1">Microdermabrasion</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8025"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/" tabindex="-1">Chemical Peel</a></li>
+                                <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8026"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/" tabindex="-1">Mesotherapy</a></li>
                               </ul>
                             </li>
                           </ul>
@@ -1729,28 +1729,28 @@ body.full-width-content #page.grid-container {
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5353">
                           <a class="elementor-item" tabindex="-1">Laser treatment</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="../best-laser-hair-removal-vadodara" tabindex="-1">Laser Hair Removal</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara" tabindex="-1">Laser Treatment for stretch marks</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara" tabindex="-1">Laser Acne Scar Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10605"><a class="elementor-sub-item" href="/best-laser-hair-removal-vadodara/" tabindex="-1">Laser Hair Removal</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5910"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/" tabindex="-1">Laser Treatment for stretch marks</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6490"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/" tabindex="-1">Laser Acne Scar Treatment</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5354">
                           <a class="elementor-item" tabindex="-1">Reconstructive surgery</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara" tabindex="-1">Burns Treatment</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara" tabindex="-1">Sex Reassignment Surgery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="../plastic-surgery-vadodara" tabindex="-1">Plastic Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4258"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/" tabindex="-1">Burns Treatment</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3559"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/" tabindex="-1">Sex Reassignment Surgery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3334"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/" tabindex="-1">Plastic Surgery</a></li>
                           </ul>
                         </li>
                         <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-2665">
                           <a class="elementor-item" tabindex="-1">Before &amp; After</a>
                           <ul class="sub-menu elementor-nav-menu--dropdown">
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="../image-gallery" tabindex="-1">Image Gallery</a></li>
-                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="../video-gallery" tabindex="-1">Video Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2669"><a class="elementor-sub-item" href="/image-gallery/" tabindex="-1">Image Gallery</a></li>
+                            <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2670"><a class="elementor-sub-item" href="/video-gallery/" tabindex="-1">Video Gallery</a></li>
                           </ul>
                         </li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="../blog" tabindex="-1">Blog</a></li>
-                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="../contact-us" tabindex="-1">Contact Us</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6239"><a class="elementor-item" href="/blog/" tabindex="-1">Blog</a></li>
+                        <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a class="elementor-item" href="/contact-us/" tabindex="-1">Contact Us</a></li>
                       </ul>
                     </nav>
                   </div>
@@ -1809,31 +1809,31 @@ body.full-width-content #page.grid-container {
                       <div class="uael-gallery-parent uael-caption- uael-gallery-unjustified">
                         <div data-image_carousel="{&quot;slidesToShow&quot;:2,&quot;slidesToScroll&quot;:1,&quot;autoplaySpeed&quot;:5000,&quot;autoplay&quot;:true,&quot;infinite&quot;:true,&quot;pauseOnHover&quot;:false,&quot;speed&quot;:500,&quot;arrows&quot;:true,&quot;dots&quot;:false,&quot;rtl&quot;:false,&quot;responsive&quot;:[{&quot;breakpoint&quot;:767,&quot;settings&quot;:{&quot;slidesToShow&quot;:1,&quot;slidesToScroll&quot;:1}}]}" class="uael-img-gallery-wrap uael-img-carousel-wrap uael-nav-arrows uael-image-lightbox-wrap" data-filter-default="All" data-lightbox_actions="[&quot;close&quot;]" data-lightbox-gallery-loop>
                           <div class="uael-grid-item uael-img-gallery-item-1">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/06/Breast-implant.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-5387" decoding="async" fetchpriority="high" height="381" src="../wp-content/uploads/2021/06/Breast-implant.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/06/Breast-implant.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-5387" decoding="async" fetchpriority="high" height="381" src="/wp-content/uploads/2021/06/Breast-implant.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-2">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/06/Breast-enlargement-with-fat.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-5380" decoding="async" height="381" src="../wp-content/uploads/2021/06/Breast-enlargement-with-fat.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/06/Breast-enlargement-with-fat.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-5380" decoding="async" height="381" src="/wp-content/uploads/2021/06/Breast-enlargement-with-fat.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-3">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-Augmentationwith-fat.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8247" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-Augmentationwith-fat.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-Augmentationwith-fat.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8247" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-Augmentationwith-fat.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-4">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-Mastopexy.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8250" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-Mastopexy.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-Mastopexy.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8250" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-Mastopexy.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-5">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-enlargement-with-fat-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8248" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-enlargement-with-fat-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-enlargement-with-fat-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8248" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-enlargement-with-fat-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-6">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-Augmentation-With-Implants.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8253" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-Augmentation-With-Implants.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-Augmentation-With-Implants.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8253" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-Augmentation-With-Implants.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-7">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-implant-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8249" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-implant-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-implant-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8249" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-implant-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-8">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-Augmentation-with-fat-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8251" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-Augmentation-with-fat-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-Augmentation-with-fat-1.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8251" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-Augmentation-with-fat-1.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                           <div class="uael-grid-item uael-img-gallery-item-9">
-                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="../wp-content/uploads/2021/09/Breast-Augmentation-with-fat-2.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8252" decoding="async" height="381" src="../wp-content/uploads/2021/09/Breast-Augmentation-with-fat-2.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
+                            <div class="uael-grid-item-content"><a class="uael-grid-img uael-grid-gallery-img uael-ins-hover elementor-clickable" data-elementor-open-lightbox="no" data-fancybox="uael-gallery" href="/wp-content/uploads/2021/09/Breast-Augmentation-with-fat-2.jpg"><div class="uael-grid-img-thumbnail uael-ins-target"><img alt="" class="attachment-full size-full wp-image-8252" decoding="async" height="381" src="/wp-content/uploads/2021/09/Breast-Augmentation-with-fat-2.jpg" width="800"/></div><div class="uael-grid-img-overlay"></div></a></div>
                           </div>
                         </div>
                       </div>
@@ -1885,8 +1885,8 @@ body.full-width-content #page.grid-container {
                           <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7191">
                             <a class="elementor-item" tabindex="-1">About Us</a>
                             <ul class="sub-menu elementor-nav-menu--dropdown">
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7192"><a class="elementor-sub-item" href="../about-amish-hospital" tabindex="-1">About Amish Hospital</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7193"><a class="elementor-sub-item" href="../about-dr-umesh-shah" tabindex="-1">About Dr. Umesh Shah</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7192"><a class="elementor-sub-item" href="/about-amish-hospital/" tabindex="-1">About Amish Hospital</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7193"><a class="elementor-sub-item" href="/about-dr-umesh-shah/" tabindex="-1">About Dr. Umesh Shah</a></li>
                             </ul>
                           </li>
                           <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7194">
@@ -1895,120 +1895,120 @@ body.full-width-content #page.grid-container {
                               <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7195">
                                 <a class="elementor-sub-item" tabindex="-1">Hair</a>
                                 <ul class="sub-menu elementor-nav-menu--dropdown">
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7206"><a class="elementor-sub-item" href="../best-hair-transplant-ahmedabad" tabindex="-1">Best Hair Transplant In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10592"><a class="elementor-sub-item" href="../best-hair-transplant-vadodara" tabindex="-1">Hair Transplant In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8964"><a class="elementor-sub-item" href="../beard-transplant-vadodara" tabindex="-1">Beard Transplant In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7208"><a class="elementor-sub-item" href="../beard-transplant-ahmedabad" tabindex="-1">Beard Transplant In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7204"><a class="elementor-sub-item" href="../best-hair-transplant-surat" tabindex="-1">Best Hair Transplant In Surat</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7225"><a class="elementor-sub-item" href="../best-hair-transplant-bharuch" tabindex="-1">Hair Transplant In Bharuch</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7226"><a class="elementor-sub-item" href="../best-hair-transplant-nadiad" tabindex="-1">Hair Transplant In Nadiad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7227"><a class="elementor-sub-item" href="../best-hair-transplant-gujarat" tabindex="-1">Hair Transplant In Gujarat</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7415"><a class="elementor-sub-item" href="../best-hair-transplant-gandhinagar" tabindex="-1">Hair Transplant In Gandhinagar</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7416"><a class="elementor-sub-item" href="../best-hair-transplant-bhavnagar" tabindex="-1">Hair Transplant In Bhavnagar</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7417"><a class="elementor-sub-item" href="../best-hair-transplant-jamnagar" tabindex="-1">Hair Transplant In Jamnagar</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7418"><a class="elementor-sub-item" href="../best-hair-transplant-junagadh" tabindex="-1">Hair Transplant In Junagadh</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7895"><a class="elementor-sub-item" href="../hair-transplant-ankleshwar" tabindex="-1">Hair Transplant In Ankleshwar</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7896"><a class="elementor-sub-item" href="../hair-transplant-anand" tabindex="-1">Hair Transplant In Anand</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7900"><a class="elementor-sub-item" href="../best-hair-transplant-rajkot" tabindex="-1">Hair Transplant In Rajkot</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7211"><a class="elementor-sub-item" href="../best-prp-ahmedabad" tabindex="-1">Best PRP In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7412"><a class="elementor-sub-item" href="../best-prp-gujarat" tabindex="-1">PRP In Gujarat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7206"><a class="elementor-sub-item" href="/best-hair-transplant-ahmedabad/" tabindex="-1">Best Hair Transplant In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10592"><a class="elementor-sub-item" href="/best-hair-transplant-vadodara/" tabindex="-1">Hair Transplant In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8964"><a class="elementor-sub-item" href="/beard-transplant-vadodara/" tabindex="-1">Beard Transplant In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7208"><a class="elementor-sub-item" href="/beard-transplant-ahmedabad/" tabindex="-1">Beard Transplant In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7204"><a class="elementor-sub-item" href="/best-hair-transplant-surat/" tabindex="-1">Best Hair Transplant In Surat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7225"><a class="elementor-sub-item" href="/best-hair-transplant-bharuch/" tabindex="-1">Hair Transplant In Bharuch</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7226"><a class="elementor-sub-item" href="/best-hair-transplant-nadiad/" tabindex="-1">Hair Transplant In Nadiad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7227"><a class="elementor-sub-item" href="/best-hair-transplant-gujarat/" tabindex="-1">Hair Transplant In Gujarat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7415"><a class="elementor-sub-item" href="/best-hair-transplant-gandhinagar/" tabindex="-1">Hair Transplant In Gandhinagar</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7416"><a class="elementor-sub-item" href="/best-hair-transplant-bhavnagar/" tabindex="-1">Hair Transplant In Bhavnagar</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7417"><a class="elementor-sub-item" href="/best-hair-transplant-jamnagar/" tabindex="-1">Hair Transplant In Jamnagar</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7418"><a class="elementor-sub-item" href="/best-hair-transplant-junagadh/" tabindex="-1">Hair Transplant In Junagadh</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7895"><a class="elementor-sub-item" href="/hair-transplant-ankleshwar/" tabindex="-1">Hair Transplant In Ankleshwar</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7896"><a class="elementor-sub-item" href="/hair-transplant-anand/" tabindex="-1">Hair Transplant In Anand</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7900"><a class="elementor-sub-item" href="/best-hair-transplant-rajkot/" tabindex="-1">Hair Transplant In Rajkot</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7211"><a class="elementor-sub-item" href="/best-prp-ahmedabad/" tabindex="-1">Best PRP In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7412"><a class="elementor-sub-item" href="/best-prp-gujarat/" tabindex="-1">PRP In Gujarat</a></li>
                                 </ul>
                               </li>
                               <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7196">
                                 <a class="elementor-sub-item" tabindex="-1">Face</a>
                                 <ul class="sub-menu elementor-nav-menu--dropdown">
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8976"><a class="elementor-sub-item" href="../face-lift-vadodara" tabindex="-1">Face Lift In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8972"><a class="elementor-sub-item" href="../chin-surgery-vadodara" tabindex="-1">Chin Surgery In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8975"><a class="elementor-sub-item" href="../ear-surgery-vadodara" tabindex="-1">Ear Surgery In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8986"><a class="elementor-sub-item" href="../lip-augmentation-vadodara" tabindex="-1">Lip Augmentation In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8998"><a class="elementor-sub-item" href="../best-chemical-peel-vadodara" tabindex="-1">Best Chemical Peel In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8991"><a class="elementor-sub-item" href="../neck-lift-vadodara" tabindex="-1">Neck Lift In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8994"><a class="elementor-sub-item" href="../rhinoplasty-surgery-vadodara" tabindex="-1">Rhinoplasty Cost In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7210"><a class="elementor-sub-item" href="../rhinoplasty-surgery-ahmedabad" tabindex="-1">Rhinoplasty Surgery In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7410"><a class="elementor-sub-item" href="../rhinoplasty-surgery-surat" tabindex="-1">Rhinoplasty In Surat</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7411"><a class="elementor-sub-item" href="../rhinoplasty-surgery-gujarat" tabindex="-1">Rhinoplasty In Gujarat</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7899"><a class="elementor-sub-item" href="../best-dimple-creation-ahmedabad" tabindex="-1">Dimple Creation In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8976"><a class="elementor-sub-item" href="/face-lift-vadodara/" tabindex="-1">Face Lift In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8972"><a class="elementor-sub-item" href="/chin-surgery-vadodara/" tabindex="-1">Chin Surgery In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8975"><a class="elementor-sub-item" href="/ear-surgery-vadodara/" tabindex="-1">Ear Surgery In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8986"><a class="elementor-sub-item" href="/lip-augmentation-vadodara/" tabindex="-1">Lip Augmentation In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8998"><a class="elementor-sub-item" href="/best-chemical-peel-vadodara/" tabindex="-1">Best Chemical Peel In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8991"><a class="elementor-sub-item" href="/neck-lift-vadodara/" tabindex="-1">Neck Lift In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8994"><a class="elementor-sub-item" href="/rhinoplasty-surgery-vadodara/" tabindex="-1">Rhinoplasty Cost In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7210"><a class="elementor-sub-item" href="/rhinoplasty-surgery-ahmedabad/" tabindex="-1">Rhinoplasty Surgery In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7410"><a class="elementor-sub-item" href="/rhinoplasty-surgery-surat/" tabindex="-1">Rhinoplasty In Surat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7411"><a class="elementor-sub-item" href="/rhinoplasty-surgery-gujarat/" tabindex="-1">Rhinoplasty In Gujarat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7899"><a class="elementor-sub-item" href="/best-dimple-creation-ahmedabad/" tabindex="-1">Dimple Creation In Ahmedabad</a></li>
                                 </ul>
                               </li>
                               <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7197">
                                 <a class="elementor-sub-item" tabindex="-1">Breast</a>
                                 <ul class="sub-menu elementor-nav-menu--dropdown">
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8968"><a class="elementor-sub-item" href="../breast-augmentation-vadodara" tabindex="-1">Breast Augmentation In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8969"><a class="elementor-sub-item" href="../breast-lift-surgery-vadodara" tabindex="-1">Breast Lift Surgery in Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7217"><a class="elementor-sub-item" href="../gynecomastia-surgery-ahmedabad" tabindex="-1">Gynecomastia Surgery In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8978"><a class="elementor-sub-item" href="../gynecomastia-surgery-vadodara" tabindex="-1">Gynecomastia In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7218"><a class="elementor-sub-item" href="../gynecomastia-surgery-gujarat" tabindex="-1">Gynecomastia Surgery In Gujarat</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7219"><a class="elementor-sub-item" href="../gynecomastia-surgery-surat" tabindex="-1">Gynecomastia Surgery In Surat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8968"><a class="elementor-sub-item" href="/breast-augmentation-vadodara/" tabindex="-1">Breast Augmentation In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8969"><a class="elementor-sub-item" href="/breast-lift-surgery-vadodara/" tabindex="-1">Breast Lift Surgery in Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7217"><a class="elementor-sub-item" href="/gynecomastia-surgery-ahmedabad/" tabindex="-1">Gynecomastia Surgery In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8978"><a class="elementor-sub-item" href="/gynecomastia-surgery-vadodara/" tabindex="-1">Gynecomastia In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7218"><a class="elementor-sub-item" href="/gynecomastia-surgery-gujarat/" tabindex="-1">Gynecomastia Surgery In Gujarat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7219"><a class="elementor-sub-item" href="/gynecomastia-surgery-surat/" tabindex="-1">Gynecomastia Surgery In Surat</a></li>
                                 </ul>
                               </li>
                               <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7198">
                                 <a class="elementor-sub-item" tabindex="-1">Body</a>
                                 <ul class="sub-menu elementor-nav-menu--dropdown">
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7207"><a class="elementor-sub-item" href="../liposuction-ahmedabad" tabindex="-1">Liposuction In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7409"><a class="elementor-sub-item" href="../best-liposuction-surat" tabindex="-1">Liposuction In Surat</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8988"><a class="elementor-sub-item" href="../liposuction-vadodara" tabindex="-1">Liposuction In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8459"><a class="elementor-sub-item" href="../vaser-liposuction-india" tabindex="-1">Vaser Liposuction In India</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8973"><a class="elementor-sub-item" href="../cryolipolysis-vadodara" tabindex="-1">Cryolipolysis In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8987"><a class="elementor-sub-item" href="../lipodissolve-vadodara" tabindex="-1">Lipodissolve In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8963"><a class="elementor-sub-item" href="../arm-lift-surgery-vadodara" tabindex="-1">Arm Lift surgery in Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8966"><a class="elementor-sub-item" href="../body-lift-surgery-vadodara" tabindex="-1">Body Lift Surgery In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8965"><a class="elementor-sub-item" href="../body-contouring-vadodara" tabindex="-1">Body Contouring In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7215"><a class="elementor-sub-item" href="../body-contouring-ahmedabad" tabindex="-1">Body Contouring In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8996"><a class="elementor-sub-item" href="../thigh-lift-vadodara" tabindex="-1">Thigh Lift In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8997"><a class="elementor-sub-item" href="../tummy-tuck-surgery-vadodara" tabindex="-1">Tummy Tuck In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7214"><a class="elementor-sub-item" href="../tummy-tuck-ahmedabad" tabindex="-1">Tummy Tuck In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8971"><a class="elementor-sub-item" href="../buttock-augmentation-surgery-vadodara" tabindex="-1">Buttock Augmentation In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7897"><a class="elementor-sub-item" href="../best-hymenoplasty-ahmedabad" tabindex="-1">Hymenoplasty In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7898"><a class="elementor-sub-item" href="../best-hymenoplasty-gujarat" tabindex="-1">Hymenoplasty In Gujarat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7207"><a class="elementor-sub-item" href="/liposuction-ahmedabad/" tabindex="-1">Liposuction In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7409"><a class="elementor-sub-item" href="/best-liposuction-surat/" tabindex="-1">Liposuction In Surat</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8988"><a class="elementor-sub-item" href="/liposuction-vadodara/" tabindex="-1">Liposuction In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8459"><a class="elementor-sub-item" href="/vaser-liposuction-india/" tabindex="-1">Vaser Liposuction In India</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8973"><a class="elementor-sub-item" href="/cryolipolysis-vadodara/" tabindex="-1">Cryolipolysis In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8987"><a class="elementor-sub-item" href="/lipodissolve-vadodara/" tabindex="-1">Lipodissolve In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8963"><a class="elementor-sub-item" href="/arm-lift-surgery-vadodara/" tabindex="-1">Arm Lift surgery in Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8966"><a class="elementor-sub-item" href="/body-lift-surgery-vadodara/" tabindex="-1">Body Lift Surgery In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8965"><a class="elementor-sub-item" href="/body-contouring-vadodara/" tabindex="-1">Body Contouring In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7215"><a class="elementor-sub-item" href="/body-contouring-ahmedabad/" tabindex="-1">Body Contouring In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8996"><a class="elementor-sub-item" href="/thigh-lift-vadodara/" tabindex="-1">Thigh Lift In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8997"><a class="elementor-sub-item" href="/tummy-tuck-surgery-vadodara/" tabindex="-1">Tummy Tuck In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7214"><a class="elementor-sub-item" href="/tummy-tuck-ahmedabad/" tabindex="-1">Tummy Tuck In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8971"><a class="elementor-sub-item" href="/buttock-augmentation-surgery-vadodara/" tabindex="-1">Buttock Augmentation In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7897"><a class="elementor-sub-item" href="/best-hymenoplasty-ahmedabad/" tabindex="-1">Hymenoplasty In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7898"><a class="elementor-sub-item" href="/best-hymenoplasty-gujarat/" tabindex="-1">Hymenoplasty In Gujarat</a></li>
                                 </ul>
                               </li>
                               <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7199">
                                 <a class="elementor-sub-item" tabindex="-1">Skin</a>
                                 <ul class="sub-menu elementor-nav-menu--dropdown">
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7209"><a class="elementor-sub-item" href="../botox-treatment-ahmedabad" tabindex="-1">Botox Treatment In Ahmedabad</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8967"><a class="elementor-sub-item" href="../botox-vadodara" tabindex="-1">Botox Treatment In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8974"><a class="elementor-sub-item" href="../dermabrasion-vadodara" tabindex="-1">Dermabrasion In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8985"><a class="elementor-sub-item" href="../leucoderma-treatment-vadodara" tabindex="-1">Leucoderma In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8990"><a class="elementor-sub-item" href="../microdermabrasion-vadodara" tabindex="-1">Microdermabrasion In Vadodara</a></li>
-                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8999"><a class="elementor-sub-item" href="../best-mesotherapy-vadodara" tabindex="-1">Mesotherapy In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7209"><a class="elementor-sub-item" href="/botox-treatment-ahmedabad/" tabindex="-1">Botox Treatment In Ahmedabad</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8967"><a class="elementor-sub-item" href="/botox-vadodara/" tabindex="-1">Botox Treatment In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8974"><a class="elementor-sub-item" href="/dermabrasion-vadodara/" tabindex="-1">Dermabrasion In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8985"><a class="elementor-sub-item" href="/leucoderma-treatment-vadodara/" tabindex="-1">Leucoderma In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8990"><a class="elementor-sub-item" href="/microdermabrasion-vadodara/" tabindex="-1">Microdermabrasion In Vadodara</a></li>
+                                  <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8999"><a class="elementor-sub-item" href="/best-mesotherapy-vadodara/" tabindex="-1">Mesotherapy In Vadodara</a></li>
                                 </ul>
                               </li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7891"><a class="elementor-sub-item" href="../cosmetic-surgery-ankleshwar" tabindex="-1">Cosmetic Surgery In Ankleshwar</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7894"><a class="elementor-sub-item" href="../cosmetic-surgery-bharuch" tabindex="-1">Cosmetic Surgery In Bharuch</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7890"><a class="elementor-sub-item" href="../cosmetic-surgery-anand" tabindex="-1">Cosmetic Surgery In anand</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7892"><a class="elementor-sub-item" href="../cosmetic-surgery-nadiad" tabindex="-1">Cosmetic Surgery In Nadiad</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7893"><a class="elementor-sub-item" href="../cosmetic-surgery-godhra" tabindex="-1">Cosmetic Surgery In Godhra</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7891"><a class="elementor-sub-item" href="/cosmetic-surgery-ankleshwar/" tabindex="-1">Cosmetic Surgery In Ankleshwar</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7894"><a class="elementor-sub-item" href="/cosmetic-surgery-bharuch/" tabindex="-1">Cosmetic Surgery In Bharuch</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7890"><a class="elementor-sub-item" href="/cosmetic-surgery-anand/" tabindex="-1">Cosmetic Surgery In anand</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7892"><a class="elementor-sub-item" href="/cosmetic-surgery-nadiad/" tabindex="-1">Cosmetic Surgery In Nadiad</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7893"><a class="elementor-sub-item" href="/cosmetic-surgery-godhra/" tabindex="-1">Cosmetic Surgery In Godhra</a></li>
                             </ul>
                           </li>
                           <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7200">
                             <a class="elementor-item" tabindex="-1">Laser Treatment</a>
                             <ul class="sub-menu elementor-nav-menu--dropdown">
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7205"><a class="elementor-sub-item" href="../best-laser-hair-removal-ahmedabad" tabindex="-1">Laser Hair Removal In Ahmedabad</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7220"><a class="elementor-sub-item" href="../laser-hair-removal-surat" tabindex="-1">Laser Hair Removal In Surat</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7221"><a class="elementor-sub-item" href="../laser-hair-removal-gujarat" tabindex="-1">Laser Hair Removal In Gujarat</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7222"><a class="elementor-sub-item" href="../laser-hair-removal-rajkot" tabindex="-1">Laser Hair Removal In Rajkot</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7223"><a class="elementor-sub-item" href="../laser-hair-removal-bhavnagar" tabindex="-1">Laser Hair Removal In Bhavnagar</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7224"><a class="elementor-sub-item" href="../laser-hair-removal-gandhinagar" tabindex="-1">Laser Hair Removal In Gandhinagar</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8982"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-vadodara" tabindex="-1">Laser Acne Scar Treatment In Vadodara</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8983"><a class="elementor-sub-item" href="../ga-laser-hair-removal" tabindex="-1">Laser Hair Removal In Vadodara</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8984"><a class="elementor-sub-item" href="../laser-treatment-stretch-marks-vadodara" tabindex="-1">Laser Treatment for stretch marks cost in Vadodara</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7414"><a class="elementor-sub-item" href="../laser-acne-scar-treatment-ahmedabad" tabindex="-1">Acne Scar Treatment In Ahmedabad</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7205"><a class="elementor-sub-item" href="/best-laser-hair-removal-ahmedabad/" tabindex="-1">Laser Hair Removal In Ahmedabad</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7220"><a class="elementor-sub-item" href="/laser-hair-removal-surat/" tabindex="-1">Laser Hair Removal In Surat</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7221"><a class="elementor-sub-item" href="/laser-hair-removal-gujarat/" tabindex="-1">Laser Hair Removal In Gujarat</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7222"><a class="elementor-sub-item" href="/laser-hair-removal-rajkot/" tabindex="-1">Laser Hair Removal In Rajkot</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7223"><a class="elementor-sub-item" href="/laser-hair-removal-bhavnagar/" tabindex="-1">Laser Hair Removal In Bhavnagar</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7224"><a class="elementor-sub-item" href="/laser-hair-removal-gandhinagar/" tabindex="-1">Laser Hair Removal In Gandhinagar</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8982"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-vadodara/" tabindex="-1">Laser Acne Scar Treatment In Vadodara</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8983"><a class="elementor-sub-item" href="/ga-laser-hair-removal/" tabindex="-1">Laser Hair Removal In Vadodara</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8984"><a class="elementor-sub-item" href="/laser-treatment-stretch-marks-vadodara/" tabindex="-1">Laser Treatment for stretch marks cost in Vadodara</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7414"><a class="elementor-sub-item" href="/laser-acne-scar-treatment-ahmedabad/" tabindex="-1">Acne Scar Treatment In Ahmedabad</a></li>
                             </ul>
                           </li>
                           <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7201">
                             <a class="elementor-item" tabindex="-1">Reconstructive Surgery</a>
                             <ul class="sub-menu elementor-nav-menu--dropdown">
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7212"><a class="elementor-sub-item" href="../gender-reassignment-surgery-india" tabindex="-1">Gender Reassignment In Surgery India</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8977"><a class="elementor-sub-item" href="../gender-reassignment-surgery-vadodara" tabindex="-1">Gender Reassignment Surgery In Vadodara</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7213"><a class="elementor-sub-item" href="../plastic-surgery-ahmedabad" tabindex="-1">Plastic Surgery Cost In Ahmedabad</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8993"><a class="elementor-sub-item" href="../plastic-surgery-vadodara" tabindex="-1">Plastic Surgery In Vadodara</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7216"><a class="elementor-sub-item" href="../plastic-surgery-surat" tabindex="-1">Plastic Surgery In Surat</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8460"><a class="elementor-sub-item" href="../burn-treatment-india" tabindex="-1">Burn Treatment In India</a></li>
-                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8970"><a class="elementor-sub-item" href="../best-hospital-for-burn-treatment-vadodara" tabindex="-1">Burns In Vadodara</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7212"><a class="elementor-sub-item" href="/gender-reassignment-surgery-india/" tabindex="-1">Gender Reassignment In Surgery India</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8977"><a class="elementor-sub-item" href="/gender-reassignment-surgery-vadodara/" tabindex="-1">Gender Reassignment Surgery In Vadodara</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7213"><a class="elementor-sub-item" href="/plastic-surgery-ahmedabad/" tabindex="-1">Plastic Surgery Cost In Ahmedabad</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8993"><a class="elementor-sub-item" href="/plastic-surgery-vadodara/" tabindex="-1">Plastic Surgery In Vadodara</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7216"><a class="elementor-sub-item" href="/plastic-surgery-surat/" tabindex="-1">Plastic Surgery In Surat</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8460"><a class="elementor-sub-item" href="/burn-treatment-india/" tabindex="-1">Burn Treatment In India</a></li>
+                              <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8970"><a class="elementor-sub-item" href="/best-hospital-for-burn-treatment-vadodara/" tabindex="-1">Burns In Vadodara</a></li>
                             </ul>
                           </li>
-                          <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7202"><a class="elementor-item" href="../contact-us" tabindex="-1">Contact Us</a></li>
-                          <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7203"><a class="elementor-item" href="../sitemap" tabindex="-1">Sitemap</a></li>
+                          <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7202"><a class="elementor-item" href="/contact-us/" tabindex="-1">Contact Us</a></li>
+                          <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7203"><a class="elementor-item" href="/sitemap/" tabindex="-1">Sitemap</a></li>
                         </ul>
                       </nav>
                     </div>
@@ -2029,7 +2029,7 @@ body.full-width-content #page.grid-container {
                           <div class="pp-info-box-icon-wrap"> <span class="pp-info-box-icon pp-icon"> <i aria-hidden="true" class="fas fa-envelope"></i> </span></div>
                           <div class="pp-info-box-content">
                             <div class="pp-info-box-title-wrap"></div>
-                            <div class="pp-info-box-description"> <a href="../cdn-cgi/l/email-protection#0564686c766d6d6a76756c716469456d6a7168646c692b666a68"><span class="__cf_email__" data-cfemail="bcddd1d5cfd4d4d3cfccd5c8ddd0fcd4d3c8d1ddd5d092dfd3d1">[email protected]</span></a></div>
+                            <div class="pp-info-box-description"> <a href="/cdn-cgi/l/email-protection#0564686c766d6d6a76756c716469456d6a7168646c692b666a68"><span class="__cf_email__" data-cfemail="bcddd1d5cfd4d4d3cfccd5c8ddd0fcd4d3c8d1ddd5d092dfd3d1">[email protected]</span></a></div>
                           </div>
                         </div>
                       </div>
@@ -2120,8 +2120,8 @@ body.full-width-content #page.grid-container {
                           </div>
                           <div id="pp-accordion-tab-content-3541" class="pp-accordion-tab-content" data-tab="1" role="tabpanel" aria-labelledby="pp-accordion-tab-title-3541">
                             <ul>
-                              <li><a href="../about-amish-hospital">About Amish Hospital</a></li>
-                              <li><a href="../about-dr-umesh-shah">About Dr. Umesh Shah</a></li>
+                              <li><a href="/about-amish-hospital/">About Amish Hospital</a></li>
+                              <li><a href="/about-dr-umesh-shah/">About Dr. Umesh Shah</a></li>
                             </ul>
                           </div>
                         </div>
@@ -2149,19 +2149,19 @@ body.full-width-content #page.grid-container {
                                               <div class="uael-faq-container uael-faq-layout-accordion" data-layout="accordion">
                                                 <div id="uael-accordion-81fd012" class="uael-faq-accordion" role="tablist">
                                                   <div class="uael-accordion-title" aria-expanded="false" role="tab"> <span class="uael-accordion-icon uael-accordion-icon-left"> <span class="uael-accordion-icon-closed"><i class="fas fa-caret-down"></i></span> <span class="uael-accordion-icon-opened"><i class="fas fa-sort-up"></i></span> </span> <span class="uael-question-81fd012 uael-question-span" id="uael-faq-1" tabindex="0">Hair</span></div>
-                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="../best-hair-transplant-surat">Best Hair Transplant Surat</a></li><li><a href="../best-hair-transplant-ahmedabad">Best Hair Transplant In Ahmedabad</a></li><li><a href="../beard-transplant-ahmedabad">Beard Transplant In Ahmedabad</a></li><li><a href="../best-prp-ahmedabad">Best PRP In Ahmedabad</a></li></ul></span> </span></div>
+                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="/best-hair-transplant-surat/">Best Hair Transplant Surat</a></li><li><a href="/best-hair-transplant-ahmedabad/">Best Hair Transplant In Ahmedabad</a></li><li><a href="/beard-transplant-ahmedabad/">Beard Transplant In Ahmedabad</a></li><li><a href="/best-prp-ahmedabad/">Best PRP In Ahmedabad</a></li></ul></span> </span></div>
                                                 </div>
                                                 <div id="uael-accordion-e20f425" class="uael-faq-accordion" role="tablist">
                                                   <div class="uael-accordion-title" aria-expanded="false" role="tab"> <span class="uael-accordion-icon uael-accordion-icon-left"> <span class="uael-accordion-icon-closed"><i class="fas fa-caret-down"></i></span> <span class="uael-accordion-icon-opened"><i class="fas fa-sort-up"></i></span> </span> <span class="uael-question-e20f425 uael-question-span" id="uael-faq-2" tabindex="0">Body</span></div>
-                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="../liposuction-ahmedabad">Liposuction In Ahmedabad</a></li></ul></span> </span></div>
+                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="/liposuction-ahmedabad/">Liposuction In Ahmedabad</a></li></ul></span> </span></div>
                                                 </div>
                                                 <div id="uael-accordion-40c231d" class="uael-faq-accordion" role="tablist">
                                                   <div class="uael-accordion-title" aria-expanded="false" role="tab"> <span class="uael-accordion-icon uael-accordion-icon-left"> <span class="uael-accordion-icon-closed"><i class="fas fa-caret-down"></i></span> <span class="uael-accordion-icon-opened"><i class="fas fa-sort-up"></i></span> </span> <span class="uael-question-40c231d uael-question-span" id="uael-faq-3" tabindex="0">Skin</span></div>
-                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="../botox-treatment-ahmedabad">Botox Treatment In Ahmedabad</a></li></ul></span> </span></div>
+                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="/botox-treatment-ahmedabad/">Botox Treatment In Ahmedabad</a></li></ul></span> </span></div>
                                                 </div>
                                                 <div id="uael-accordion-0d5b197" class="uael-faq-accordion" role="tablist">
                                                   <div class="uael-accordion-title" aria-expanded="false" role="tab"> <span class="uael-accordion-icon uael-accordion-icon-left"> <span class="uael-accordion-icon-closed"><i class="fas fa-caret-down"></i></span> <span class="uael-accordion-icon-opened"><i class="fas fa-sort-up"></i></span> </span> <span class="uael-question-0d5b197 uael-question-span" id="uael-faq-4" tabindex="0">Face</span></div>
-                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="../rhinoplasty-surgery-ahmedabad">Rhinoplasty In Ahmedabad</a></li></ul></span> </span></div>
+                                                  <div class="uael-accordion-content" role="tabpanel"> <span> <span><ul><li><a href="/rhinoplasty-surgery-ahmedabad/">Rhinoplasty In Ahmedabad</a></li></ul></span> </span></div>
                                                 </div>
                                               </div>
                                             </div>
@@ -2188,7 +2188,7 @@ body.full-width-content #page.grid-container {
                           </div>
                           <div id="pp-accordion-tab-content-1131" class="pp-accordion-tab-content" data-tab="1" role="tabpanel" aria-labelledby="pp-accordion-tab-title-1131">
                             <ul>
-                              <li><a href="../best-laser-hair-removal-ahmedabad">Laser Hair Removal In Ahmedabad</a></li>
+                              <li><a href="/best-laser-hair-removal-ahmedabad/">Laser Hair Removal In Ahmedabad</a></li>
                             </ul>
                           </div>
                         </div>
@@ -2205,7 +2205,7 @@ body.full-width-content #page.grid-container {
                           </div>
                           <div id="pp-accordion-tab-content-1031" class="pp-accordion-tab-content" data-tab="1" role="tabpanel" aria-labelledby="pp-accordion-tab-title-1031">
                             <ul>
-                              <li><a href="../gender-reassignment-surgery-india">Sex Reassignment Surgery In India</a></li>
+                              <li><a href="/gender-reassignment-surgery-india/">Sex Reassignment Surgery In India</a></li>
                             </ul>
                           </div>
                         </div>
@@ -2215,14 +2215,14 @@ body.full-width-content #page.grid-container {
                   <div class="elementor-element elementor-element-757cc0f elementor-align-left elementor-mobile-align-left elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="757cc0f" data-element_type="widget" data-widget_type="icon-list.default">
                     <div class="elementor-widget-container">
                       <ul class="elementor-icon-list-items">
-                        <li class="elementor-icon-list-item"> <a href="../contact-us"> <span class="elementor-icon-list-text">Contact Us</span> </a></li>
+                        <li class="elementor-icon-list-item"> <a href="/contact-us/"> <span class="elementor-icon-list-text">Contact Us</span> </a></li>
                       </ul>
                     </div>
                   </div>
                   <div class="elementor-element elementor-element-3adf8e5 elementor-align-left elementor-mobile-align-left elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="3adf8e5" data-element_type="widget" data-widget_type="icon-list.default">
                     <div class="elementor-widget-container">
                       <ul class="elementor-icon-list-items">
-                        <li class="elementor-icon-list-item"> <a href="../sitemap"> <span class="elementor-icon-list-text">Sitemap</span> </a></li>
+                        <li class="elementor-icon-list-item"> <a href="/sitemap/"> <span class="elementor-icon-list-text">Sitemap</span> </a></li>
                       </ul>
                     </div>
                   </div>
@@ -2242,7 +2242,7 @@ body.full-width-content #page.grid-container {
                           <div class="pp-info-box-icon-wrap"> <span class="pp-info-box-icon pp-icon"> <i aria-hidden="true" class="fas fa-envelope"></i> </span></div>
                           <div class="pp-info-box-content">
                             <div class="pp-info-box-title-wrap"></div>
-                            <div class="pp-info-box-description"> <a href="../cdn-cgi/l/email-protection#badbd7d3c9d2d2d5c9cad3cedbd6fad2d5ced7dbd3d694d9d5d7"><span class="__cf_email__" data-cfemail="e6878b8f958e8e8995968f92878aa68e89928b878f8ac885898b">[email protected]</span></a></div>
+                            <div class="pp-info-box-description"> <a href="/cdn-cgi/l/email-protection#badbd7d3c9d2d2d5c9cad3cedbd6fad2d5ced7dbd3d694d9d5d7"><span class="__cf_email__" data-cfemail="e6878b8f958e8e8995968f92878aa68e89928b878f8ac885898b">[email protected]</span></a></div>
                           </div>
                         </div>
                       </div>
@@ -2310,7 +2310,7 @@ body.full-width-content #page.grid-container {
         </div>
       </div>
     </div>
-    <script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
     <script type="speculationrules"> {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/generatepress/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]} </script>
     <script> //Scroll to Top
  jQuery(document).ready(function( $ ){
@@ -2328,44 +2328,44 @@ $(window).scroll(function () {
  });
  //Scroll to Top END
 }); </script>
-    <noscript><img alt="" height="1" src="../_external/www.facebook.com/tr_9e6ffc36.bin" style="display: none;" width="1"/></noscript>
+    <noscript><img alt="" height="1" src="/_external/www.facebook.com/tr_9e6ffc36.bin" style="display: none;" width="1"/></noscript>
     <script id="flying-scripts" type="text/javascript">const loadScriptsTimer=setTimeout(loadScripts,4*1000);const userInteractionEvents=["mouseover","keydown","touchstart","touchmove","wheel"];userInteractionEvents.forEach(function(event){window.addEventListener(event,triggerScriptLoader,{passive:!0})});function triggerScriptLoader(){loadScripts();clearTimeout(loadScriptsTimer);userInteractionEvents.forEach(function(event){window.removeEventListener(event,triggerScriptLoader,{passive:!0})})}
 function loadScripts(){document.querySelectorAll("script[data-type='lazy']").forEach(function(elem){elem.setAttribute("src",elem.getAttribute("data-src"))})}</script>
-    <script id="siteground-optimizer-lazy-sizes-js-js" src="../wp-content/plugins/sg-cachepress/assets/js/lazysizes.min.js"></script>
+    <script id="siteground-optimizer-lazy-sizes-js-js" src="/wp-content/plugins/sg-cachepress/assets/js/lazysizes.min.js"></script>
     <script id="generate-main-js-extra"> var generatepressMenu = {"toggleOpenedSubMenus":"1","openSubMenuLabel":"Open Sub-Menu","closeSubMenuLabel":"Close Sub-Menu"};
 //# sourceURL=generate-main-js-extra </script>
-    <script id="generate-main-js" src="../wp-content/themes/generatepress/assets/js/main.min.js"></script>
-    <script id="wp-polyfill-js" src="../wp-includes/js/dist/vendor/wp-polyfill.min.js"></script>
-    <script id="smartmenus-js" src="../wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js"></script>
-    <script id="uael-isotope-js" src="../wp-content/plugins/ultimate-elementor/assets/lib/isotope/isotope.min.js"></script>
-    <script id="imagesloaded-js" src="../wp-includes/js/imagesloaded.min.js"></script>
-    <script id="uael-slick-js" src="../wp-content/plugins/ultimate-elementor/assets/lib/slick/slick.min.js"></script>
-    <script id="uael-element-resize-js" src="../wp-content/plugins/ultimate-elementor/assets/lib/jquery-element-resize/jquery_resize.min.js"></script>
+    <script id="generate-main-js" src="/wp-content/themes/generatepress/assets/js/main.min.js"></script>
+    <script id="wp-polyfill-js" src="/wp-includes/js/dist/vendor/wp-polyfill.min.js"></script>
+    <script id="smartmenus-js" src="/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js"></script>
+    <script id="uael-isotope-js" src="/wp-content/plugins/ultimate-elementor/assets/lib/isotope/isotope.min.js"></script>
+    <script id="imagesloaded-js" src="/wp-includes/js/imagesloaded.min.js"></script>
+    <script id="uael-slick-js" src="/wp-content/plugins/ultimate-elementor/assets/lib/slick/slick.min.js"></script>
+    <script id="uael-element-resize-js" src="/wp-content/plugins/ultimate-elementor/assets/lib/jquery-element-resize/jquery_resize.min.js"></script>
     <script id="uael-frontend-script-js-extra"> var uael_script = {"ajax_url":"https://amishospital.com/wp-admin/admin-ajax.php"};
 var uael_post_loader_script = {"post_loader":"https://amishospital.com/wp-content/plugins/ultimate-elementor/assets/img/post-loader.gif"};
 var uael_login_form_script = {"ajax_url":"https://amishospital.com/wp-admin/admin-ajax.php","invalid_mail":"Enter valid Email!","pass_unmatch":"The specified password do not match!","required":"This Field is required!","incorrect_password":"Error: The Password you have entered is incorrect.","invalid_username":"Unknown username. Check again or try your email address.","invalid_email":"Unknown email address. Check again or try your username.","logged_in_message":"Thanks for logging in, ","wp_version":"1"};
 //# sourceURL=uael-frontend-script-js-extra </script>
-    <script id="uael-frontend-script-js" src="../wp-content/plugins/ultimate-elementor/assets/min-js/uael-frontend.min.js"></script>
-    <script id="uael-fancybox-js" src="../wp-content/plugins/ultimate-elementor/assets/lib/fancybox/jquery_fancybox.min.js"></script>
-    <script id="uael-justified-js" src="../wp-content/plugins/ultimate-elementor/assets/lib/justifiedgallery/justifiedgallery.min.js"></script>
-    <script id="powerpack-frontend-js" src="../wp-content/plugins/powerpack-lite-for-elementor/assets/js/min/frontend.min.js"></script>
-    <script id="elementor-pro-webpack-runtime-js" src="../wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js"></script>
-    <script id="elementor-webpack-runtime-js" src="../wp-content/plugins/elementor/assets/js/webpack.runtime.min.js"></script>
-    <script id="elementor-frontend-modules-js" src="../wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>
+    <script id="uael-frontend-script-js" src="/wp-content/plugins/ultimate-elementor/assets/min-js/uael-frontend.min.js"></script>
+    <script id="uael-fancybox-js" src="/wp-content/plugins/ultimate-elementor/assets/lib/fancybox/jquery_fancybox.min.js"></script>
+    <script id="uael-justified-js" src="/wp-content/plugins/ultimate-elementor/assets/lib/justifiedgallery/justifiedgallery.min.js"></script>
+    <script id="powerpack-frontend-js" src="/wp-content/plugins/powerpack-lite-for-elementor/assets/js/min/frontend.min.js"></script>
+    <script id="elementor-pro-webpack-runtime-js" src="/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js"></script>
+    <script id="elementor-webpack-runtime-js" src="/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js"></script>
+    <script id="elementor-frontend-modules-js" src="/wp-content/plugins/elementor/assets/js/frontend-modules.min.js"></script>
     <script id="elementor-pro-frontend-js-before"> var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/amishospital.com\/wp-admin\/admin-ajax.php","nonce":"a1226f302a","urls":{"assets":"https:\/\/amishospital.com\/wp-content\/plugins\/elementor-pro\/assets\/"},"i18n":{"toc_no_headings_found":"No headings were found on this page."},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"google":{"title":"Google+","has_counter":true},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"}},
 "facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/amishospital.com\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
 //# sourceURL=elementor-pro-frontend-js-before </script>
-    <script id="elementor-pro-frontend-js" src="../wp-content/plugins/elementor-pro/assets/js/frontend.min.js"></script>
-    <script id="elementor-waypoints-js" src="../wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js"></script>
+    <script id="elementor-pro-frontend-js" src="/wp-content/plugins/elementor-pro/assets/js/frontend.min.js"></script>
+    <script id="elementor-waypoints-js" src="/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js"></script>
     <script id="jquery-ui-core-js-before"> jQuery.uiBackCompat = true;
 //# sourceURL=jquery-ui-core-js-before </script>
-    <script id="jquery-ui-core-js" src="../wp-includes/js/jquery/ui/core.min.js"></script>
+    <script id="jquery-ui-core-js" src="/wp-includes/js/jquery/ui/core.min.js"></script>
     <script id="elementor-frontend-js-extra"> var uael_particles_script = {"uael_particles_url":"https://amishospital.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js","particles_url":"https://amishospital.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js"};
 //# sourceURL=elementor-frontend-js-extra </script>
     <script id="elementor-frontend-js-before"> var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselWrapperAriaLabel":"Carousel | Horizontal scrolling: Arrow Left & Right","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}},
 "version":"3.21.5","is_static":false,"experimentalFeatures":{"e_optimized_assets_loading":true,"additional_custom_breakpoints":true,"e_swiper_latest":true,"container_grid":true,"home_screen":true,"ai-layout":true,"landing-pages":true,"form-submissions":true,"video-playlist":true},"urls":{"assets":"https:\/\/amishospital.com\/wp-content\/plugins\/elementor\/assets\/"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":3923,"title":"Breast%20Augmentation%20Surgery%20-%20Amish%20Hospital","excerpt":"","featuredImage":false}};
 //# sourceURL=elementor-frontend-js-before </script>
-    <script id="elementor-frontend-js" src="../wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
+    <script id="elementor-frontend-js" src="/wp-content/plugins/elementor/assets/js/frontend.min.js"></script>
     <script id="elementor-frontend-js-after"> window.scope_array = [];
  window.backend = 0;
  jQuery.cachedScript = function( url, options ) {
@@ -2420,13 +2420,13 @@ var uael_login_form_script = {"ajax_url":"https://amishospital.com/wp-admin/admi
  }); 
 //# sourceURL=elementor-frontend-js-after
 </script>
-    <script id="pro-elements-handlers-js" src="../wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js"></script>
+    <script id="pro-elements-handlers-js" src="/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js"></script>
     <script id="wp-emoji-settings" type="application/json"> {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://amishospital.com/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}} </script>
     <script type="module"> /*! This file is auto-generated */
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
 //# sourceURL=https://amishospital.com/wp-includes/js/wp-emoji-loader.min.js </script>
     <a class="scroll-to-top fade in"> <i class="fas fa-angle-up"></i> </a>
-    <div class="mob-sticky-cta d-flex d-md-none"> <a data-uw-styling-context="true" href="../contact-us">Contact us</a> <a data-uw-styling-context="true" href="tel:9974807544">Call Us</a></div>
+    <div class="mob-sticky-cta d-flex d-md-none"> <a data-uw-styling-context="true" href="/contact-us/">Contact us</a> <a data-uw-styling-context="true" href="tel:9974807544">Call Us</a></div>
     <script type="text/javascript"> document.addEventListener("DOMContentLoaded", function() {
  var lazyloadImages = document.querySelectorAll("img.lazy"); 
  var lazyloadThrottleTimeout; 
